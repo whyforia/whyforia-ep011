@@ -1,0 +1,17 @@
+[
+  {
+    "id": "g4b",
+    "text": "He puts the man's card on the table. He doesn't throw it away.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "He puts the man's card on the table. He doesn't throw it away",
+        "gen_s": 4.1
+      }
+    ]
+  }
+]
