@@ -1,0 +1,504 @@
+[
+ {
+  "id": "a0",
+  "text": "I have three bedrooms, one bathroom, and a gutter that leaks."
+ },
+ {
+  "id": "a1",
+  "text": "I have a man of seventy-one, who sleeps in a chair."
+ },
+ {
+  "id": "a2",
+  "text": "And tonight, somebody has parked outside me, with the lights off."
+ },
+ {
+  "id": "a3",
+  "text": "They've been there for forty minutes."
+ },
+ {
+  "id": "a4",
+  "text": "They aren't thieves. They're doing what people their age do on a Friday night."
+ },
+ {
+  "id": "a5",
+  "text": "They're looking at a house."
+ },
+ {
+  "id": "a6",
+  "text": "My name is Fourteen Alder Street. And this is about the room nobody opens."
+ },
+ {
+  "id": "b0",
+  "text": "They came to see me in nineteen eighty-five. Frank drove a delivery van. Helen taught second grade."
+ },
+ {
+  "id": "b1",
+  "text": "They walked through me once. Eleven minutes."
+ },
+ {
+  "id": "b2",
+  "text": "The kitchen's awful.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 0.0,
+   "delivery.conversational": 2.0
+  },
+  "who": "HELEN"
+ },
+ {
+  "id": "b3",
+  "text": "It's terrible.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.0,
+   "delivery.conversational": 2.0,
+   "pitch.pitch": 0.4
+  },
+  "who": "FRANK_YOUNG"
+ },
+ {
+  "id": "b4",
+  "text": "Shall we?",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 0.0,
+   "delivery.conversational": 2.0
+  },
+  "who": "HELEN"
+ },
+ {
+  "id": "b5",
+  "text": "That was it. They said yes in the driveway. He was twenty-eight."
+ },
+ {
+  "id": "b6",
+  "text": "They painted Bedroom Three yellow, because they didn't know who was coming."
+ },
+ {
+  "id": "b7",
+  "text": "Maggie came. Then Ben came. Then a dog came, and nobody had voted for the dog."
+ },
+ {
+  "id": "b8",
+  "text": "Every birthday, somebody stood against the door of Bedroom Three, with a book on their head. And Helen drew a line."
+ },
+ {
+  "id": "b9",
+  "text": "Socks on my stairs. A baseball through my window. Four people, one bathroom."
+ },
+ {
+  "id": "b10",
+  "text": "You have no idea how good it feels to be full."
+ },
+ {
+  "id": "c0",
+  "text": "Houses don't empty all at once."
+ },
+ {
+  "id": "c1",
+  "text": "Ben left with a backpack. Maggie left with a van. The dog left the way dogs do."
+ },
+ {
+  "id": "c2",
+  "text": "The lines on the door stopped."
+ },
+ {
+  "id": "c3",
+  "text": "Bedroom Three got a treadmill. Then it got the boxes that were on the treadmill."
+ },
+ {
+  "id": "c4",
+  "text": "And two winters ago, Helen went into hospital with a small bag. Only the bag came home."
+ },
+ {
+  "id": "c5",
+  "text": "Frank closed the door of Bedroom Three. He turned off the heating in there."
+ },
+ {
+  "id": "c6",
+  "text": "Now he lives in two of my rooms. The kitchen, and the chair."
+ },
+ {
+  "id": "c7",
+  "text": "I'm two thousand square feet. I've never been so big."
+ },
+ {
+  "id": "d0",
+  "text": "The car outside belongs to Dan and Maya."
+ },
+ {
+  "id": "d1",
+  "text": "They rent one room, with a kitchen in it. Or one kitchen, with a bed in it. It depends on the time of day."
+ },
+ {
+  "id": "d2",
+  "text": "The baby's due in March."
+ },
+ {
+  "id": "d3",
+  "text": "If we take the coats out, the crib fits in the closet.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "d4",
+  "text": "Dan. We're not putting the baby in the closet.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "d5",
+  "text": "With the door open.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "d6",
+  "text": "They've been saving for six years. Every spring, they know exactly how much they need. And every spring, the house has moved."
+ },
+ {
+  "id": "d7",
+  "text": "When Frank bought me, most people got their first house before they were thirty."
+ },
+ {
+  "id": "d8",
+  "text": "Today, the typical first-time buyer in America is forty."
+ },
+ {
+  "id": "d9",
+  "text": "So on Fridays, they drive. They pick a street with trees. They turn off the lights. And they choose who'd sleep where."
+ },
+ {
+  "id": "d10",
+  "text": "That one. Upstairs, on the left. That's a yellow room. I can tell.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "e0",
+  "text": "Now, this is where somebody tells you whose fault it is."
+ },
+ {
+  "id": "e1",
+  "text": "Frank reads it on his phone. People like him are sitting on all the houses."
+ },
+ {
+  "id": "e2",
+  "text": "He reads it twice. He looks at the ceiling. He looks at me."
+ },
+ {
+  "id": "e3",
+  "text": "Maya reads it on hers. People like her buy too many coffees."
+ },
+ {
+  "id": "e4",
+  "text": "She looks at her coffee. It's tap water. It's in a coffee cup."
+ },
+ {
+  "id": "e5",
+  "text": "There's a number behind it, and the number is true. Boomers with no children at home own twenty-eight percent of America's big houses. Millennials with children own sixteen."
+ },
+ {
+  "id": "e6",
+  "text": "So it looks simple. He has rooms he doesn't use. They need a room. He should just go."
+ },
+ {
+  "id": "e7",
+  "text": "He tried."
+ },
+ {
+  "id": "f0",
+  "text": "In October, he put on the good jacket, and he went to see a condo."
+ },
+ {
+  "id": "f1",
+  "text": "One bedroom. Very low maintenance.",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "AGENT"
+ },
+ {
+  "id": "f2",
+  "text": "He'd sell me, he'd pay the fees, he'd pay the taxes. And the condo would cost nearly all of it. For a third of the space."
+ },
+ {
+  "id": "f3",
+  "text": "More than half of the owners his age have finished paying for their homes. If they move, they start again. At seventy-one."
+ },
+ {
+  "id": "f4",
+  "text": "Where would the table go?",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.6,
+   "delivery.tempo": -0.4,
+   "delivery.conversational": 1.5
+  },
+  "who": "FRANK"
+ },
+ {
+  "id": "f5",
+  "text": "You wouldn't need a table that size, sir.",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "AGENT"
+ },
+ {
+  "id": "f6",
+  "text": "He thought about that all the way home."
+ },
+ {
+  "id": "f7",
+  "text": "So he isn't sitting on me. He's stuck in me. It looks the same from the street."
+ },
+ {
+  "id": "g0",
+  "text": "In January, a man rings the bell. He doesn't look at Frank. He looks at my walls."
+ },
+ {
+  "id": "g1",
+  "text": "Cash. This week. You don't even have to clean.",
+  "base": "Jett_en-energetic_M_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.5,
+   "identity.age": 1.0
+  },
+  "who": "BUYER"
+ },
+ {
+  "id": "g2",
+  "text": "Would you live here?",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.6,
+   "delivery.tempo": -0.4,
+   "delivery.conversational": 1.5
+  },
+  "who": "FRANK"
+ },
+ {
+  "id": "g3",
+  "text": "In this? No. This comes down.",
+  "base": "Jett_en-energetic_M_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.5,
+   "identity.age": 1.0
+  },
+  "who": "BUYER"
+ },
+ {
+  "id": "g4",
+  "text": "Frank says he'll think about it. And I felt that in every one of my beams."
+ },
+ {
+  "id": "g5",
+  "text": "That night it snows, and then it freezes, and the gutter over Bedroom Three starts to pull away."
+ },
+ {
+  "id": "g6",
+  "text": "Helen always held the ladder."
+ },
+ {
+  "id": "g7",
+  "text": "It's Friday. Half past eleven. There's a car outside with the lights off."
+ },
+ {
+  "id": "g8",
+  "text": "Dan. There's a man on that roof.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "g9",
+  "text": "The first foot slips. Then the ladder does."
+ },
+ {
+  "id": "g10",
+  "text": "And then the ladder stops."
+ },
+ {
+  "id": "g11",
+  "text": "I've got it! I've got it. Don't look down.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "g12",
+  "text": "Who the hell are you?",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.6,
+   "delivery.tempo": -0.4,
+   "delivery.conversational": 1.5
+  },
+  "who": "FRANK"
+ },
+ {
+  "id": "g13",
+  "text": "We're... we were looking at your house.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "h0",
+  "text": "So he makes them tea. What else do you do, with people who've saved your neck?"
+ },
+ {
+  "id": "h1",
+  "text": "They sit at the table. The big one. It's the first time in two years that anybody has needed more than one chair."
+ },
+ {
+  "id": "h2",
+  "text": "Maya asks for the bathroom. She takes the wrong door."
+ },
+ {
+  "id": "h3",
+  "text": "It's cold in there. It smells of cardboard. And under the dust, on one wall, it's yellow."
+ },
+ {
+  "id": "h4",
+  "text": "She finds the lines. Maggie, five. Ben, three. Ben, eleven, on his toes, cheating."
+ },
+ {
+  "id": "h5",
+  "text": "He was. He was cheating.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.6,
+   "delivery.tempo": -0.4,
+   "delivery.conversational": 1.5
+  },
+  "who": "FRANK"
+ },
+ {
+  "id": "h6",
+  "text": "He hasn't stood in that doorway for two years. He's standing in it now."
+ },
+ {
+  "id": "h7",
+  "text": "Nobody says a word about money."
+ },
+ {
+  "id": "i0",
+  "text": "They can't afford me. He can't afford to leave. That's still true in the morning."
+ },
+ {
+  "id": "i1",
+  "text": "So it takes a lawyer, three Sundays, and one terrible argument about the heating."
+ },
+ {
+  "id": "i2",
+  "text": "Frank keeps the downstairs. His kitchen, his table, his chair. They get the stairs, and everything at the top of them."
+ },
+ {
+  "id": "i3",
+  "text": "They pay him every month. Slowly. The way he paid for me. And one day, a long time from now, I'm theirs."
+ },
+ {
+  "id": "i4",
+  "text": "I'm not saying it works for everyone. I'm one house."
+ },
+ {
+  "id": "i5",
+  "text": "But I've been listening to people through my walls for sixty years. And they were never on two sides. They were on two sides of a door."
+ },
+ {
+  "id": "j0",
+  "text": "Bedroom Three is warm again. It has a crib in it, and a very small person who has opinions at four in the morning."
+ },
+ {
+  "id": "j1",
+  "text": "Dan fixed the gutter. Then Frank fixed what Dan did to the gutter."
+ },
+ {
+  "id": "j2",
+  "text": "Last Sunday, somebody stood against the door, with a book on their head. It wasn't the baby."
+ },
+ {
+  "id": "j3",
+  "text": "Stand up straight, Frank.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "j4",
+  "text": "This is straight.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.6,
+   "delivery.tempo": -0.4,
+   "delivery.conversational": 1.5
+  },
+  "who": "FRANK"
+ },
+ {
+  "id": "j5",
+  "text": "He's two inches shorter than he used to be. They wrote it down anyway."
+ },
+ {
+  "id": "j6",
+  "text": "On Friday nights, nobody parks outside me anymore."
+ },
+ {
+  "id": "j7",
+  "text": "I have three bedrooms, one bathroom, and a gutter that doesn't leak."
+ },
+ {
+  "id": "j8",
+  "text": "I'm full."
+ }
+]
