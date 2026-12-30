@@ -1,0 +1,222 @@
+[
+  {
+    "id": "a1",
+    "text": "I have a man of seventy-one, who sleeps in a chair.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 3.07,
+        "words_heard": 0.833,
+        "heard": "I have a man of 71, who sleeps in a chair.",
+        "gen_s": 3.7
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 3.2,
+        "words_heard": 0.833,
+        "heard": "I have a man of 71, who sleeps in a chair.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 3.53,
+        "words_heard": 0.833,
+        "heard": "I have a man of 71, who sleeps in a chair.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "text": "The kitchen's awful.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 3.07,
+        "words_heard": 1.0,
+        "heard": "The kitchen's awful. I'd tie.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 147,
+        "ok": true,
+        "dur_s": 1.53,
+        "words_heard": 1.0,
+        "heard": "The kitchen's awful.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "text": "You have no idea how good it feels to be full.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "You have no idea how good it feels to be full.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "I'm two thousand square feet. I've never been so big.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 3.07,
+        "words_heard": 0.8,
+        "heard": "I'm 2,000 square feet. I've never been so big.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 3.2,
+        "words_heard": 0.8,
+        "heard": "I'm 2,000 square feet. I've never been so big.",
+        "gen_s": 3.3
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 3.27,
+        "words_heard": 0.8,
+        "heard": "I'm 2,000 square feet. I've never been so big.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "d7",
+    "text": "When Frank bought me, most people got their first house before they were thirty.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 0.929,
+        "heard": "When Frank bought me, most people got their first house before they were 30.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "She looks at her coffee. It's tap water. It's in a coffee cup.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "She looks at her coffee. It's tap water. It's in a coffee cup.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "text": "Where would the table go?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.07,
+        "words_heard": 1.0,
+        "heard": "Where would the table go?",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "text": "Frank says he'll think about it. And I felt that in every one of my beams.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.938,
+        "heard": "Frank says he'll think about it and I felt that in every one of my beans",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "g12",
+    "text": "Who the hell are you?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "Who the hell are you?",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "h6",
+    "text": "He hasn't stood in that doorway for two years. He's standing in it now.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.73,
+        "words_heard": 1.0,
+        "heard": "He hasn't stood in that doorway for two years. He's standing in it now.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "j0",
+    "text": "Bedroom Three is warm again. It has a crib in it, and a very small person who has opinions at four in the morning.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.67,
+        "words_heard": 1.0,
+        "heard": "Bedroom three is warm again. It has a crib in it and a very small person who has opinions at four in the morning",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "j8",
+    "text": "I'm full.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 0.93,
+        "words_heard": 1.0,
+        "heard": "I'm full",
+        "gen_s": 2.0
+      }
+    ]
+  }
+]
