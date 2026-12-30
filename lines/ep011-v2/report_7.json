@@ -1,0 +1,215 @@
+[
+  {
+    "id": "b0",
+    "text": "They came to see me in nineteen eighty-five. Frank drove a delivery van. Helen taught second grade.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 5.73,
+        "words_heard": 0.833,
+        "heard": "They came to see me in 1985 Frank drove a delivery van Helen taught second grade",
+        "gen_s": 4.3
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 5.47,
+        "words_heard": 0.833,
+        "heard": "They came to see me in 1985. Frank drove a delivery van. Helen taught second grade.",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 0.833,
+        "heard": "They came to see me in 1985. Frank drove a delivery van. Helen taught second grade.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "b8",
+    "text": "Every birthday, somebody stood against the door of Bedroom Three, with a book on their head. And Helen drew a line.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.6,
+        "words_heard": 0.952,
+        "heard": "Every birthday, somebody stood against the door of Bedroom 3, with a book on their head.  And Helen drew a line.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "Frank closed the door of Bedroom Three. He turned off the heating in there.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.33,
+        "words_heard": 0.929,
+        "heard": "Frank closed the door of bedroom 3. He turned off the heating in there.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "With the door open.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 6.27,
+        "words_heard": 1.0,
+        "heard": "With the door open, with the door open, with the door open.",
+        "gen_s": 4.6
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "With the door open.  With the door open.",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 6.07,
+        "words_heard": 1.0,
+        "heard": "...with the door open with...  ...with the door open with...",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "e2",
+    "text": "He reads it twice. He looks at the ceiling. He looks at me.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.27,
+        "words_heard": 1.0,
+        "heard": "He reads it twice. He looks at the ceiling. He looks at me.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "text": "He'd sell me, he'd pay the fees, he'd pay the taxes. And the condo would cost nearly all of it. For a third of the space.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.73,
+        "words_heard": 1.0,
+        "heard": "He'd sell me, he'd pay the fees, he'd pay the taxes, and the condo would cost nearly  all of it.  For a third of the space.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "Would you live here?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "Would you live here?",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "g10",
+    "text": "And then the ladder stops.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 1.73,
+        "words_heard": 1.0,
+        "heard": "and then the ladder stops.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "text": "She finds the lines. Maggie, five. Ben, three. Ben, eleven, on his toes, cheating.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 6.73,
+        "words_heard": 0.786,
+        "heard": "She finds the lines Maggie 5 Ben 3 Ben 11 on his toes cheating",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 6.33,
+        "words_heard": 0.786,
+        "heard": "She finds the lines, Maggie 5, Ben 3, Ben 11 on his toes cheating.",
+        "gen_s": 4.6
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 5.47,
+        "words_heard": 0.786,
+        "heard": "She finds the lines Maggie 5 Ben 3 Ben 11 on his toes cheating",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "i4",
+    "text": "I'm not saying it works for everyone. I'm one house.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "I'm not saying it works for everyone. I'm One House.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "j6",
+    "text": "On Friday nights, nobody parks outside me anymore.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "On Friday nights, nobody parks outside me anymore.",
+        "gen_s": 3.1
+      }
+    ]
+  }
+]
