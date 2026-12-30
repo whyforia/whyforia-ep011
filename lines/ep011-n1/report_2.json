@@ -1,0 +1,17 @@
+[
+  {
+    "id": "h1b",
+    "text": "Somebody laughs. I'd forgotten what that does to a wall.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "Somebody laughs. I'd forgotten what that does to a wall",
+        "gen_s": 3.9
+      }
+    ]
+  }
+]
