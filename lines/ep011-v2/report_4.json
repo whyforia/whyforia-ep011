@@ -1,0 +1,183 @@
+[
+  {
+    "id": "a4",
+    "text": "They aren't thieves. They're doing what people their age do on a Friday night.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.27,
+        "words_heard": 1.0,
+        "heard": "They aren't thieves. They're doing what people their age do on a Friday night.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "b5",
+    "text": "That was it. They said yes in the driveway. He was twenty-eight.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 4.07,
+        "words_heard": 0.846,
+        "heard": "That was it. They said yes in the driveway. He was 28.",
+        "gen_s": 3.3
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 0.846,
+        "heard": "That was it. They said yes in the driveway. He was 28.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 3.93,
+        "words_heard": 0.846,
+        "heard": "That was it. They said yes in the driveway. He was 28.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "text": "The lines on the door stopped.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.0,
+        "words_heard": 1.0,
+        "heard": "The lines on the door stopped.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "text": "The baby's due in March.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "The baby's due in March.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "text": "That one. Upstairs, on the left. That's a yellow room. I can tell.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "That one upstairs on the left. That's a yellow room. I can tell",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "text": "He tried.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 1.27,
+        "words_heard": 1.0,
+        "heard": "He tried.",
+        "gen_s": 1.9
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "text": "So he isn't sitting on me. He's stuck in me. It looks the same from the street.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.53,
+        "words_heard": 1.0,
+        "heard": "So he isn't sitting on me. He's stuck in me. It looks the same from the street.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "g7",
+    "text": "It's Friday. Half past eleven. There's a car outside with the lights off.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.0,
+        "words_heard": 1.0,
+        "heard": "It's Friday, half past eleven. There's a car outside with the lights off.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "h1",
+    "text": "They sit at the table. The big one. It's the first time in two years that anybody has needed more than one chair.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.93,
+        "words_heard": 1.0,
+        "heard": "They sit at the table, the big one.  It's the first time in two years that anybody has needed more than one chair.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "i1",
+    "text": "So it takes a lawyer, three Sundays, and one terrible argument about the heating.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "So it takes a lawyer, three Sundays and one terrible argument about the heating.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "j3",
+    "text": "Stand up straight, Frank.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 1.0,
+        "heard": "Stand up straight, Frank.",
+        "gen_s": 2.5
+      }
+    ]
+  }
+]
