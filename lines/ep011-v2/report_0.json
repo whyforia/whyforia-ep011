@@ -1,0 +1,190 @@
+[
+  {
+    "id": "a0",
+    "text": "I have three bedrooms, one bathroom, and a gutter that leaks.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "I have three bedrooms, one bathroom and a gutter that leaks.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "They walked through me once. Eleven minutes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 0.857,
+        "heard": "They walked through me once 11 minutes",
+        "gen_s": 2.0
+      }
+    ]
+  },
+  {
+    "id": "b9",
+    "text": "Socks on my stairs. A baseball through my window. Four people, one bathroom.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "Socks on my stairs a baseball through my window four people one bathroom",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "text": "Now he lives in two of my rooms. The kitchen, and the chair.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "Now he lives in two of my rooms, the kitchen and the chair.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "text": "They've been saving for six years. Every spring, they know exactly how much they need. And every spring, the house has moved.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.73,
+        "words_heard": 1.0,
+        "heard": "They've been saving for six years.  Every spring, they know exactly how much they need, and every spring, the house has moved.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "Maya reads it on hers. People like her buy too many coffees.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "Maya reads it on hers. People like her buy too many coffees.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "More than half of the owners his age have finished paying for their homes. If they move, they start again. At seventy-one.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 8.87,
+        "words_heard": 0.913,
+        "heard": "More than half of the owners his age have finished paying for their homes. If they move, they start again.  At 71",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "In this? No. This comes down.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "In this no this comes down",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "g11",
+    "text": "I've got it! I've got it. Don't look down.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "I've got it, I've got it. Don't look down.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "text": "He was. He was cheating.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "He was, he was, he was cheating.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 147,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "He was. He was cheating.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "i5",
+    "text": "But I've been listening to people through my walls for sixty years. And they were never on two sides. They were on two sides of a door.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 7.0,
+        "words_heard": 0.963,
+        "heard": "But I've been listening to people through my walls for 60 years.  And they were never on two sides.  They were on two sides of a door.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "j7",
+    "text": "I have three bedrooms, one bathroom, and a gutter that doesn't leak.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "I have three bedrooms, one bathroom, and a gutter that doesn't leak.",
+        "gen_s": 2.7
+      }
+    ]
+  }
+]
