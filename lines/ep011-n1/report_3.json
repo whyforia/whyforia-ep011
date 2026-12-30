@@ -1,0 +1,17 @@
+[
+  {
+    "id": "i1b",
+    "text": "Frank likes it cold. Maya likes it warm. They're still discussing it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Frank likes it cold, Maya likes it warm. They're still discussing it.",
+        "gen_s": 4.3
+      }
+    ]
+  }
+]
