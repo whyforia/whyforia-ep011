@@ -399,7 +399,7 @@ def _(c,t,d): kitchen(c,t,night=True); glowc(c,960,330,900,WARM,.45); b=lambda q
 @shot("h1b",1)
 def _(c,t,d): j=5*math.sin(t*34)*(1-clamp(t/d)); c.rectangle(0,0,W,H); rgba(c,hexc("D9C7A0")); c.fill(); [line(c,i*160,0,i*160,H,hexc("CDB98E"),40) for i in range(13)]; c.save(); c.translate(j,0); pict(c,560,230,800,560); c.restore(); [circle(c,500+(i*337)%940,800+(i*151+t*150)%280,8,hexc("F3EBDD")) for i in range(9)]
 @shot("i1b")
-def _(c,t,d): living(c,t,night=False,tv=False); frankchair(c,t,"smile",960,960,1.0,(.2,0)); rrect(c,700,190,230,110,18); fillstroke(c,hexc("4F7CAC"),9); T(c,"62°",815,276,96,WHITE,**BN)
+def _(c,t,d): living(c,t,night=False,tv=False); frankchair(c,t,"smile",960,960,1.0,(.2,0)); rrect(c,640,150,230,110,18); fillstroke(c,hexc("4F7CAC"),9); T(c,"62°",755,236,96,WHITE,**BN)
 @shot("i1b",1)
 def _(c,t,d): j=4*math.sin(t*38); room3(c,t,"yellow","grey"); preg(c,960+j,1040,.88,"mayaw",mood="worried",look=(-.3,0),t=t); y=1040-(1080-250)*.88; rrect(c,870+j,y-36,180,76,34); fillstroke(c,hexc("4F7CAC"),10); rrect(c,1000+j,y+10,56,190,22); fillstroke(c,hexc("4F7CAC"),10); c.new_path(); y2=1040-(1080+8)*.88; c.move_to(866+j,y2+86); c.curve_to(870+j,y2-40,1050+j,y2-40,1054+j,y2+86); c.close_path(); fillstroke(c,hexc("4F7CAC"),10); circle(c,960+j,y2-18,28,WHITE,INK,9)
 @shot("j6b")
