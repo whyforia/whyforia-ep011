@@ -13,7 +13,16 @@ A house tells the story of the two families stuck on either side of its front do
 Frank, Helen, Dan, Maya and the house on Alder Street are invented. The animation is original and the narrator's voice is synthetic. What they agree on at the end is one family's arrangement, not financial or legal advice.
 
 CHAPTERS
-{{CH}}
+0:00 The parked car
+0:30 1985
+1:19 Empty
+2:02 Dan and Maya
+2:56 Whose fault?
+3:38 Stuck
+4:22 The ladder
+5:28 Three chairs
+6:17 One house
+7:03 Full
 
 WHAT IT IS BASED ON
 [S1] Boomers with no children at home own about 28% of US homes with three or more bedrooms, millennials with children about 16%; 57.8% of boomer homeowners have no mortgage: Redfin, "The Great Housing Mismatch", 2 April 2026 (2024 Census data)
