@@ -4,6 +4,8 @@
 **BEDROOM 3 | An Animated Short Film** (channel format, 25 Dec)
 Direct alternative, for an A/B title test (the searched words): **Boomers Can't Leave. Gen Z Can't Get In.**
 
+Situation title (30 Dec research, `whyforia-core/research/title-psychology.md`: titles that tell the whole situation did 27–106k on a 463-subscriber channel, labels did 1–3k): **He Can't Leave His House. They Can't Afford One. So They Did This. | An Animated Short Film**
+
 ## Thumbnail
 `thumbnails/ep011/A_rooms.jpg` (recommended: "3 ROOMS / 0 ROOMS"), `B_house.jpg` (no text)
 
