@@ -1,0 +1,183 @@
+[
+  {
+    "id": "a3",
+    "text": "They've been there for forty minutes.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 2.27,
+        "words_heard": 0.833,
+        "heard": "They've been there for 40 minutes.",
+        "gen_s": 1.9
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 2.2,
+        "words_heard": 0.833,
+        "heard": "They've been there for 40 minutes.",
+        "gen_s": 1.9
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 2.07,
+        "words_heard": 0.833,
+        "heard": "They've been there for 40 minutes.",
+        "gen_s": 1.9
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "text": "Shall we?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 1.27,
+        "words_heard": 1.0,
+        "heard": "Shall we",
+        "gen_s": 1.6
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "text": "Ben left with a backpack. Maggie left with a van. The dog left the way dogs do.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 0.941,
+        "heard": "Then left with a backpack. Maggie left with a van. The dog left the way dogs do.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "text": "They rent one room, with a kitchen in it. Or one kitchen, with a bed in it. It depends on the time of day.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.47,
+        "words_heard": 1.0,
+        "heard": "They rent one room with a kitchen in it, or one kitchen with a bed in it.  It depends on the time of day.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "d9",
+    "text": "So on Fridays, they drive. They pick a street with trees. They turn off the lights. And they choose who'd sleep where.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "So on Fridays they drive, they pick a street with trees, they turn off the lights, and they choose who'd sleep where.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "text": "So it looks simple. He has rooms he doesn't use. They need a room. He should just go.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.33,
+        "words_heard": 1.0,
+        "heard": "So, it looks simple. He has rooms he doesn't use. They need a room. He should just go.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "text": "He thought about that all the way home.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "He thought about that all the way home.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "Helen always held the ladder.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.0,
+        "words_heard": 1.0,
+        "heard": "Helen always held the ladder.",
+        "gen_s": 1.9
+      }
+    ]
+  },
+  {
+    "id": "h0",
+    "text": "So he makes them tea. What else do you do, with people who've saved your neck?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "So he makes them tea.  What else do you do, with people who've saved your neck?",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "i0",
+    "text": "They can't afford me. He can't afford to leave. That's still true in the morning.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.33,
+        "words_heard": 1.0,
+        "heard": "They can't afford me, he can't afford to leave.  That's still true in the morning.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "j2",
+    "text": "Last Sunday, somebody stood against the door, with a book on their head. It wasn't the baby.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "Last Sunday somebody stood against the door with a book on their head. It wasn't the baby.",
+        "gen_s": 3.0
+      }
+    ]
+  }
+]
