@@ -21,6 +21,12 @@ def holder(c,key,x,y,s_,lx,t,mood="flat",look=(0,0),talk=False):
     """somebody standing beside a ladder, both hands on its near rail"""
     q=1 if lx>x else -1; person(c,key,x,y,s_,mood=mood,look=look,t=t,talk=talk,arms=(False,False)); p=D[key]; col=hexc(p.get("coat") or p["shirt"]); sh=(126 if p.get("female") else 150)-14; top=y+(-p["h"]+319)*s_
     P_arm(c,x-q*sh*s_,top,lx,top+150*s_,col,SKIN[key],46*s_,-q); P_arm(c,x+q*sh*s_,top,lx,top+30*s_,col,SKIN[key],46*s_,-q)
+def climber(c,key,x,y,s_,w,yb,t,mood="oh",look=(0,0),talk=False):
+    """somebody on a ladder: the rails run past the head, one hand on each rail"""
+    p=D[key]; hy=y-(p["h"]+135)*s_; ladder(c,x,yb,hy-90*s_,w); person(c,key,x,y,s_,mood=mood,look=look,t=t,talk=talk,arms=(False,False)); col=hexc(p.get("coat") or p["shirt"]); sh=(126 if p.get("female") else 150)-14; top=y+(-p["h"]+319)*s_
+    for q in(-1,1):
+        rx,ry=x+q*w/2,top+(70 if q>0 else 10)*s_; P8.arm(c,x+q*sh*s_,top,rx,ry,col,46*s_,q,SKIN[key],hand=False,elbow=(x+q*(sh+62)*s_,top+190*s_),ol=6*s_); circle(c,rx,ry,27*s_,SKIN[key],INK,7*s_); [line(c,rx-20*s_,ry+k*17*s_,rx+20*s_,ry+k*17*s_,INK,4*s_) for k in(-.55,.45)]
+import people08 as P8
 BN=dict(face="Bebas Neue",bold=False)
 # ------------------------------------------------------------------------------------------------ a
 @shot("a0")
@@ -278,13 +284,13 @@ def _(c,t,d): carin(c,t,md="oh",mm="oh",ld=(-.3,-.6),lm=(.2,-.6),talk="m",snow=T
 @shot("g9")
 def _(c,t,d): u=e(t,.35,.75); grad(c,hexc("141C3E"),hexc("2B3A66"),0,H); [ (line(c,q,0,q,H,INK,54),line(c,q,0,q,H,hexc("C9D1E0"),34)) for q in(620,1300)]; [ (line(c,620,y,1300,y,INK,50),line(c,620,y,1300,y,hexc("C9D1E0"),30),rrect(c,650,y-26,620,16,8),fillstroke(c,WHITE,5)) for y in(330,780)]; [ (c.save(),c.translate(x,y),c.rotate(r),rrect(c,-58,-560,130,520,40),fillstroke(c,hexc("4A5468"),12),c.new_path(),c.move_to(-64,-70),c.line_to(74,-70),c.line_to(74,-20),c.curve_to(150,-10,150,30,120,34),c.line_to(-64,34),c.close_path(),fillstroke(c,hexc("3A2E28"),12),c.restore()) for x,y,r in((840,726,0),(1080+190*u,726+180*u,-.5*u))]; snowwin(c,t,40)
 @shot("g9",1)
-def _(c,t,d): u=ease_in(clamp(t/d)); eaves(c,t,1.1); c.save(); c.translate(1080,1400); c.rotate(.20*u); c.translate(-1080,-1400); ladder(c,1080,1400,270,190); person(c,"frankw",1080,1130,.82,mood="oh",look=(.5,.6),t=t,pose="hold"); [circle(c,1080+q*64,1130-(1110-485)*.82,24,SKIN["frankw"],INK,6) for q in(-1,1)]; c.restore()
+def _(c,t,d): u=ease_in(clamp(t/d)); eaves(c,t,1.1); c.save(); c.translate(1080,1400); c.rotate(.20*u); c.translate(-1080,-1400); climber(c,"frankw",1080,1130,.82,300,1400,t,"oh",(.5,.6)); c.restore()
 @shot("g10")
 def _(c,t,d): k=max(0,1-t/.35); grad(c,hexc("141C3E"),hexc("2B3A66"),0,H); c.save(); c.translate(26*k*math.sin(t*50),0); [ (line(c,q,0,q,H,INK,64),line(c,q,0,q,H,hexc("C9D1E0"),42)) for q in(700,1220)]; [ (line(c,700,y,1220,y,INK,54),line(c,700,y,1220,y,hexc("C9D1E0"),32)) for y in(180,900)]; [ (c.save(),c.translate(960+q*260,540),c.scale(q,1),rrect(c,60,-80,900,170,70),fillstroke(c,hexc("2F4A66"),14),[ (rrect(c,-62,-92+i*48,150,46,22),fillstroke(c,SKIN["danw"],9)) for i in range(4)],c.restore()) for q in(-1,1)]; c.restore(); [line(c,960+math.cos(a)*470,540+math.sin(a)*430,960+math.cos(a)*(560+60*k),540+math.sin(a)*(510+60*k),LUCK2,14) for a in(-2.3,-1.9,-1.2,-.85)] if t<d*.7 else None
 @shot("g11")
 def _(c,t,d): front(c,t,"night","bare",.95,snow=1,wins=(0,0,.45,0),gut=1.,blue=True,s=1.12,x=1060); ladder(c,840,1000,180,140); holder(c,"danw",520,1060,.86,770,t,"oh",(.35,-.8),True); preg(c,190,1060,.82,"mayaw",mood="worried",look=(.4,-.7),t=t)
 @shot("g12")
-def _(c,t,d): eaves(c,t,1.1); ladder(c,1080,1400,250,190); person(c,"frankw",1080,1330,.98,mood="oh",look=(-.4,.8),t=t,talk=True,pose="hold"); [circle(c,1080+q*78,1330-(1110-485)*.98,28,SKIN["frankw"],INK,8) for q in(-1,1)]
+def _(c,t,d): eaves(c,t,1.1); climber(c,"frankw",1080,1330,.98,350,1400,t,"oh",(-.4,.8),True)
 @shot("g13")
 def _(c,t,d): yard(c,t,"night",1); lamp(c,1560,880,620); person(c,"danw",800,1060,.86,mood="worried",look=(.3,-.7),t=t,talk=True); preg(c,1150,1060,.86,"mayaw",mood="smile",look=(-.1,-.7),t=t); snowwin(c,t,70)
 # ------------------------------------------------------------------------------------------------ h
@@ -333,7 +339,7 @@ def _(c,t,d): n=int(clamp(t/(d*.9))*11)+1; kitchen(c,t); c.rectangle(0,0,W,H); c
 @shot("i3",1)
 def _(c,t,d): u=e(t,.2,d*.7); grad(c,hexc("F6C28B"),hexc("E0906B"),0,H); glowc(c,960,540,800,WHITE,.3); (c.save(),c.translate(700,600),c.scale(-1,1),strokehand(c,0,0,1.55,SKIN["frank"],hexc("A8483C"),.06),c.restore()); openhand(c,1300,1040,1.45,SKIN["mayap"],-.25,sleeve=hexc("F2A33A")); X=820+330*u; c.save(); c.translate(X,560+230*u); c.rotate(.5); circle(c,-110,0,60,LUCK2,INK,11); circle(c,-110,0,24,hexc("E0906B"),INK,8); rrect(c,-54,-15,230,30,6); fillstroke(c,LUCK2,10); [ (rrect(c,110+q*34,12,20,34,3),fillstroke(c,LUCK2,8)) for q in(0,1)]; c.restore()
 @shot("i4")
-def _(c,t,d): yard(c,t,"night"); [casa(c,t,x,880,.40,wins=(0,0,0,0),col=hexc(q)) for x,q in((190,"6E8FB0"),(570,"8E9A6A"),(1350,"9A7AA8"),(1730,"B58A5A"))]; casa(c,t,960,880,.46,wins=(1,1,1,1)); glowc(c,960,700,420,AMB2,.25); c.rectangle(0,870,W,8); rgba(c,INK); c.fill()
+def _(c,t,d): yard(c,t,"night"); [casa(c,t,x,880,.40,wins=(0,0,0,0),col=hexc(q),nr='') for x,q in((190,"6E8FB0"),(570,"8E9A6A"),(1350,"9A7AA8"),(1730,"B58A5A"))]; casa(c,t,960,880,.46,wins=(1,1,1,1)); glowc(c,960,700,420,AMB2,.25); c.rectangle(0,870,W,8); rgba(c,INK); c.fill()
 @shot("i5")
 def _(c,t,d): cutaway(c,t,(.5,.5,.5,.5),()); [ (c.new_path(),c.arc(960,560,140+((t*150+i*190)%760),0,TAU),outline(c,9,.5*(1-((t*150+i*190)%760)/760),WHITE),c.stroke()) for i in range(4)]; T(c,"60 YEARS",960,620,230,WHITE,**BN)
 @shot("i5",1)
@@ -347,9 +353,9 @@ def preg0(c,x,y,s,t): person(c,"mayap",x,y,s,pose="hold_baby",mood="smile",look=
 @shot("j0",1)
 def _(c,t,d): j=5*math.sin(t*30); grad(c,hexc("1A2346"),hexc("33406E"),0,H); glowc(c,960,520,700,hexc("FFE1A0"),.35); ellipse(c,960,900,430,300,hexc("9FD8FF"),INK,13); P.swaddled_face(c,960+j,520,250,asleep=False); c.new_path(); c.arc(960+j,655,70,0,TAU); fillstroke(c,hexc("7A2E3A"),10); ellipse(c,960+j,690,38,20,hexc("F27A8A")); rrect(c,1420,120,360,150,20); fillstroke(c,hexc("1A2140"),9); T(c,"04:00",1600,230,120,LUCK2,**BN); [line(c,960+math.cos(a)*(390+20*math.sin(t*12)),520+math.sin(a)*330,960+math.cos(a)*470,520+math.sin(a)*400,WHITE,13) for a in(-2.6,-2.2,-.95,-.55)]
 @shot("j1")
-def _(c,t,d): yard(c,t,"day"); casa(c,t,1080,880,1.06,night=False,gut=.22); ladder(c,720,1000,230,140); person(c,"dan",720,800,.62,mood="smile",look=(.2,-.5),t=t,pose="hold"); [circle(c,720+q*52,800-(1150-485)*.62,20,SKIN["dan"],INK,6) for q in(-1,1)]; person(c,"frank",380,1050,.80,mood="worried",look=(.5,-.7),t=t)
+def _(c,t,d): yard(c,t,"day"); casa(c,t,1080,880,1.06,night=False,gut=.22); climber(c,"dan",720,830,.62,226,1000,t,"smile",(.2,-.5)); person(c,"frank",380,1050,.80,mood="worried",look=(.5,-.7),t=t)
 @shot("j1",1)
-def _(c,t,d): yard(c,t,"day"); casa(c,t,900,880,1.06,night=False,gut=0); ladder(c,1230,1000,230,136); person(c,"frank",1230,790,.58,mood="smile",look=(-.5,-.4),t=t,pose="hold"); [circle(c,1230+q*50,790-(1110-485)*.58,18,SKIN["frank"],INK,6) for q in(-1,1)]; holder(c,"dan",1590,1056,.84,1298,t,"flat",(-.35,-.8)); [line(c,820+i*70,196+4*math.sin(t*3+i),846+i*70,170,LUCK2,10) for i in range(4)]
+def _(c,t,d): yard(c,t,"day"); casa(c,t,900,880,1.06,night=False,gut=0); climber(c,"frank",1230,760,.58,212,1000,t,"smile",(-.5,-.4)); holder(c,"dan",1560,1050,.72,1298,t,"flat",(-.35,-.8)); [line(c,820+i*70,196+4*math.sin(t*3+i),846+i*70,170,LUCK2,10) for i in range(4)]
 def slippers(c,t,lift=0.):
     c.rectangle(0,0,W,H); rgba(c,hexc("8FB0B8")); c.fill(); [ (rrect(c,q,-20,120,860,4),fillstroke(c,hexc("F3EBDD"),14)) for q in(330,1470)]; c.rectangle(0,820,W,260); rgba(c,hexc("B98A5A")); c.fill(); line(c,0,820,W,820,INK,12); [line(c,0,900+i*80,W,900+i*80,hexc("96693E"),6) for i in range(3)]
     for q in(-1,1):
@@ -385,7 +391,7 @@ def _(c,t,d): box(c,t); rrect(c,620,470,560,390,6); fillstroke(c,hexc("DDE2E9"),
 @shot("f5",1)
 def _(c,t,d): grad(c,hexc("C9D1DC"),hexc("98A2B2"),0,H); face(c,"frankj",t,"sad",(-.2,.6),y=1470,s=1.2)
 @shot("g7",1)
-def _(c,t,d): front(c,t,"night","bare",.95,snow=1,wins=(0,0,.45,0),gut=.8,blue=True,s=1.0,x=1060); ladder(c,760,985,250,120); person(c,"frankw",760,640,.40,mood="worried",look=(.2,-.5),t=t,pose="hold"); [circle(c,760+q*34,640-(1110-485)*.40,12,SKIN["frankw"],INK,5) for q in(-1,1)]
+def _(c,t,d): front(c,t,"night","bare",.95,snow=1,wins=(0,0,.45,0),gut=.8,blue=True,s=1.0,x=1060); climber(c,"frankw",760,690,.40,150,985,t,"worried",(.2,-.5))
 @shot("g13",1)
 def _(c,t,d): grad(c,hexc("141C3E"),hexc("2B3A66"),0,H); face(c,"frankw",t,"flat" if t<d*.5 else "smile",(-.2,.7),y=1480,s=1.22); snowwin(c,t,50)
 @shot("c5b")

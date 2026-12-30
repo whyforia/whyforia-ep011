@@ -50,7 +50,7 @@ def tree(c,x,y,s,kind="leaf",t=0.):
         for a,b,r in((-120,-350,110),(110,-360,115),(0,-300,120),(-60,-470,120),(80,-480,110),(0,-420,140)): circle(c,a+q,b,r,hexc(col),INK,10)
         for a,b,r in((-120,-350,100),(110,-360,105),(0,-300,110),(-60,-470,110),(80,-480,100),(0,-420,130)): circle(c,a+q,b,r,hexc(col))
     c.restore()
-def casa(c,t,x=960,y=880,s=1.,wins=(0,0,0,0),night=True,snow=0.,gut=0.,lids=0.,col=None,door=None,sil=(),blue=False,drip=False,bed3=None):
+def casa(c,t,x=960,y=880,s=1.,wins=(0,0,0,0),night=True,snow=0.,gut=0.,lids=0.,col=None,door=None,sil=(),blue=False,drip=False,bed3=None,nr="14"):
     """wins: upper left (Bedroom 3), upper right, lower left, lower right: 0 dark .. 1 lit. gut 0..1: the gutter hanging. lids: blinds."""
     w=mix(col or hexc("C9775A"),hexc("1A2140"),.42 if night else 0); trim=mix(hexc("F3EBDD"),hexc("2B3A66"),.35 if night else 0); roof=mix(hexc("5B4A5E"),hexc("10162E"),.35 if night else 0)
     c.save(); c.translate(x,y); c.scale(s,s)
@@ -69,7 +69,7 @@ def casa(c,t,x=960,y=880,s=1.,wins=(0,0,0,0),night=True,snow=0.,gut=0.,lids=0.,c
         if lids>0: c.rectangle(a-82,b-86,164,172*lids); rgba(c,mix(trim,INK,.15)); c.fill(); [line(c,a-82,b-86+172*lids*j/5,a+82,b-86+172*lids*j/5,mix(trim,INK,.4),3) for j in range(1,6)]
         c.restore(); line(c,a,b-88,a,b+88,trim,9); line(c,a-84,b,a+84,b,trim,9); rrect(c,a-104,b+88,208,24,4); fillstroke(c,trim,7)
         if snow>0: rrect(c,a-102,b+74,204,20,10); fillstroke(c,WHITE,5)
-    rrect(c,-72,-250,144,250,4); fillstroke(c,door or mix(TEAL,INK,.25 if night else 0),10); circle(c,46,-120,10,LUCK2,INK,4); rrect(c,-98,-20,196,26,4); fillstroke(c,hexc("8A8FA0"),7); T(c,"14",0,-190,50,LUCK2,face="Bebas Neue",bold=False)
+    rrect(c,-72,-250,144,250,4); fillstroke(c,door or mix(TEAL,INK,.25 if night else 0),10); circle(c,46,-120,10,LUCK2,INK,4); rrect(c,-98,-20,196,26,4); fillstroke(c,hexc("8A8FA0"),7); nr and T(c,nr,0,-190,50,LUCK2,face="Bebas Neue",bold=False)
     # gutter
     c.save(); c.translate(440,-588); c.rotate(-.065*gut); rrect(c,-900,-10,900,28,12); fillstroke(c,mix(hexc("DDE3EA"),INK,.25 if night else .05),7)
     if snow>.5: [ (c.new_path(),c.move_to(-880+i*62,16),c.line_to(-846+i*62,16),c.line_to(-863+i*62,60+(i*37)%46),c.close_path(),fillstroke(c,hexc("CDE6F6"),4)) for i in range(14)]
