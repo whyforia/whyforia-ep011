@@ -1,0 +1,175 @@
+[
+  {
+    "id": "a6",
+    "text": "My name is Fourteen Alder Street. And this is about the room nobody opens.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 0.929,
+        "heard": "My name is Fourteen Older Street, and this is about the room nobody opens.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "Maggie came. Then Ben came. Then a dog came, and nobody had voted for the dog.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "Maggie came then Ben came then a dog came and nobody had voted for the dog",
+        "gen_s": 5.9
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "And two winters ago, Helen went into hospital with a small bag. Only the bag came home.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.67,
+        "words_heard": 1.0,
+        "heard": "And two winters ago, Helen went into hospital with a small bag. Only the bag came home.",
+        "gen_s": 5.5
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "Dan. We're not putting the baby in the closet.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Dan, we're not putting the baby in the closet.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "Frank reads it on his phone. People like him are sitting on all the houses.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Frank reads it on his phone. People like him are sitting on all the houses.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "One bedroom. Very low maintenance.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "One bedroom, very low maintenance.",
+        "gen_s": 4.7
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 4.0,
+        "words_heard": 1.0,
+        "heard": "One bedroom. Very low maintenance.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "Cash. This week. You don't even have to clean.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "Cash this week. You don't even have to clean",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "g9",
+    "text": "The first foot slips. Then the ladder does.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.87,
+        "words_heard": 0.875,
+        "heard": "The first foot slips, then the latter does.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "text": "It's cold in there. It smells of cardboard. And under the dust, on one wall, it's yellow.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "It's cold in there, it smells of cardboard, and under the dust on one wall it's yellow.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "i3",
+    "text": "They pay him every month. Slowly. The way he paid for me. And one day, a long time from now, I'm theirs.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.07,
+        "words_heard": 1.0,
+        "heard": "They pay him every month, slowly, the way he paid for me. And one day, a long time from now, I'm theirs.",
+        "gen_s": 6.3
+      }
+    ]
+  },
+  {
+    "id": "j5",
+    "text": "He's two inches shorter than he used to be. They wrote it down anyway.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "He's two inches shorter than he used to be.  They wrote it down anyway.",
+        "gen_s": 4.3
+      }
+    ]
+  }
+]
