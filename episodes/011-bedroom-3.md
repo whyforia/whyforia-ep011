@@ -27,6 +27,7 @@ c2. The lines on the door stopped.
 c3. Bedroom Three got a treadmill. Then it got the boxes that were on the treadmill.
 c4. And two winters ago, Helen went into hospital with a small bag. Only the bag came home.
 c5. Frank closed the door of Bedroom Three. He turned off the heating in there.
+c5b. He says it's the heating bill. It isn't the heating bill.
 c6. Now he lives in two of my rooms. The kitchen, and the chair.
 c7. I'm two thousand square feet. I've never been so big.
 
@@ -65,6 +66,7 @@ g1. BUYER: Cash. This week. You don't even have to clean.
 g2. FRANK: Would you live here?
 g3. BUYER: In this? No. This comes down.
 g4. Frank says he'll think about it. And I felt that in every one of my beams.
+g4b. He puts the man's card on the table. He doesn't throw it away.
 g5. That night it snows, and then it freezes, and the gutter over Bedroom Three starts to pull away.
 g6. Helen always held the ladder.
 g7. It's Friday. Half past eleven. There's a car outside with the lights off.
@@ -77,6 +79,7 @@ g13. DAN: We're... we were looking at your house.
 
 h0. So he makes them tea. What else do you do, with people who've saved your neck?
 h1. They sit at the table. The big one. It's the first time in two years that anybody has needed more than one chair.
+h1b. Somebody laughs. I'd forgotten what that does to a wall.
 h2. Maya asks for the bathroom. She takes the wrong door.
 h3. It's cold in there. It smells of cardboard. And under the dust, on one wall, it's yellow.
 h4. She finds the lines. Maggie, five. Ben, three. Ben, eleven, on his toes, cheating.
@@ -86,6 +89,7 @@ h7. Nobody says a word about money.
 
 i0. They can't afford me. He can't afford to leave. That's still true in the morning.
 i1. So it takes a lawyer, three Sundays, and one terrible argument about the heating.
+i1b. Frank likes it cold. Maya likes it warm. They're still discussing it.
 i2. Frank keeps the downstairs. His kitchen, his table, his chair. They get the stairs, and everything at the top of them.
 i3. They pay him every month. Slowly. The way he paid for me. And one day, a long time from now, I'm theirs.
 i4. I'm not saying it works for everyone. I'm one house.
@@ -98,5 +102,6 @@ j3. MAYA: Stand up straight, Frank.
 j4. FRANK: This is straight.
 j5. He's two inches shorter than he used to be. They wrote it down anyway.
 j6. On Friday nights, nobody parks outside me anymore.
+j6b. There's nothing to look at. Only people, having dinner.
 j7. I have three bedrooms, one bathroom, and a gutter that doesn't leak.
 j8. I'm full.

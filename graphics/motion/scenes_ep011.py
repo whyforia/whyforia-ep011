@@ -350,7 +350,13 @@ def _(c,t,d): j=5*math.sin(t*30); grad(c,hexc("1A2346"),hexc("33406E"),0,H); glo
 def _(c,t,d): yard(c,t,"day"); casa(c,t,1080,880,1.06,night=False,gut=.22); ladder(c,720,1000,230,140); person(c,"dan",720,800,.62,mood="smile",look=(.2,-.5),t=t,pose="hold"); [circle(c,720+q*52,800-(1150-485)*.62,20,SKIN["dan"],INK,6) for q in(-1,1)]; person(c,"frank",380,1050,.80,mood="worried",look=(.5,-.7),t=t)
 @shot("j1",1)
 def _(c,t,d): yard(c,t,"day"); casa(c,t,900,880,1.06,night=False,gut=0); ladder(c,1230,1000,230,136); person(c,"frank",1230,790,.58,mood="smile",look=(-.5,-.4),t=t,pose="hold"); [circle(c,1230+q*50,790-(1110-485)*.58,18,SKIN["frank"],INK,6) for q in(-1,1)]; holder(c,"dan",1590,1056,.84,1298,t,"flat",(-.35,-.8)); [line(c,820+i*70,196+4*math.sin(t*3+i),846+i*70,170,LUCK2,10) for i in range(4)]
+def slippers(c,t,lift=0.):
+    c.rectangle(0,0,W,H); rgba(c,hexc("8FB0B8")); c.fill(); [ (rrect(c,q,-20,120,860,4),fillstroke(c,hexc("F3EBDD"),14)) for q in(330,1470)]; c.rectangle(0,820,W,260); rgba(c,hexc("B98A5A")); c.fill(); line(c,0,820,W,820,INK,12); [line(c,0,900+i*80,W,900+i*80,hexc("96693E"),6) for i in range(3)]
+    for q in(-1,1):
+        c.save(); c.translate(960+q*170,930-lift); rrect(c,-82,-700,164,640,40); fillstroke(c,hexc("4A5468"),14); rrect(c,-56,-90,112,60,20); fillstroke(c,hexc("F3EBDD"),10); c.new_path(); c.move_to(-104,-46); c.curve_to(-104,-100,104,-100,104,-46); c.line_to(104,2); c.line_to(-104,2); c.close_path(); fillstroke(c,hexc("8E4A5A"),14); rrect(c,-112,-6,224,28,12); fillstroke(c,hexc("F3EBDD"),10); c.restore()
 @shot("j2")
+def _(c,t,d): slippers(c,t)
+@shot("j2",1)
 def _(c,t,d): measured(c,t,"frank",860,1030,.80,mood="flat",look=(.5,0)); preg0(c,1330,1040,.84,t)
 @shot("j3")
 def _(c,t,d): grad(c,YEL,hexc("E0B04A"),0,H); face(c,"mayap",t,"smile",(-.6,.1),y=1420,s=1.2,talk=True)
@@ -372,3 +378,30 @@ def _(c,t,d): front(c,t,"night","blos",.95,wins=(1,1,1,1),s=1.08,sil=((0,-24,6),
 @shot("end")
 def _(c,t,d):
     grad(c,hexc("22304E"),hexc("14213D"),0,H); T(c,"WATCH THIS ONE NEXT",960,190,110,WHITE,face="Bebas Neue",bold=False); rrect(c,560,560,800,450,20); fillstroke(c,hexc("1B2338"),8); T(c,"SUBSCRIBE",300,850,64,LUCK2); circle(c,300,640,130,hexc("1B2338"),INK,8); b=10*math.sin(t*4); K.line(c,[(960,260+b),(960,470+b)],26,LUCK2); K.line(c,[(890,400+b),(960,480+b),(1030,400+b)],26,LUCK2)
+@shot("j4",1)
+def _(c,t,d): u=e(t,.15,.6); slippers(c,t,64*u+3*math.sin(t*12)*u); [ (line(c,960+q*170-70,960,960+q*170-70,960-46*u,CORAL,12),line(c,960+q*170+70,960,960+q*170+70,960-46*u,CORAL,12)) for q in(-1,1)] if u>.3 else None
+@shot("f1",1)
+def _(c,t,d): box(c,t); rrect(c,620,470,560,390,6); fillstroke(c,hexc("DDE2E9"),12); rrect(c,640,440,520,50,8); fillstroke(c,hexc("3A4055"),10); [circle(c,780+q*230,440,40,hexc("5A6075"),INK,8) for q in(0,1)]; rrect(c,880,800,120,60,8); c.save(); c.translate(960,440); rrect(c,-46,-90,92,90,14); fillstroke(c,CORAL,10); [ (c.new_path(),c.move_to(0,-86),c.curve_to(q*30,-150,q*80,-170,q*110,-230),c.curve_to(q*40,-210,q*4,-160,0,-86),fillstroke(c,hexc("5E9E5A"),8)) for q in(-1,-.3,.5,1.1)]; c.restore(); rrect(c,1070,330,150,54,8); fillstroke(c,WHITE,7); T(c,"PLASTIC",1145,372,46,NAV,**BN)
+@shot("f5",1)
+def _(c,t,d): grad(c,hexc("C9D1DC"),hexc("98A2B2"),0,H); face(c,"frankj",t,"sad",(-.2,.6),y=1470,s=1.2)
+@shot("g7",1)
+def _(c,t,d): front(c,t,"night","bare",.95,snow=1,wins=(0,0,.45,0),gut=.8,blue=True,s=1.0,x=1060); ladder(c,760,985,250,120); person(c,"frankw",760,640,.40,mood="worried",look=(.2,-.5),t=t,pose="hold"); [circle(c,760+q*34,640-(1110-485)*.40,12,SKIN["frankw"],INK,5) for q in(-1,1)]
+@shot("g13",1)
+def _(c,t,d): grad(c,hexc("141C3E"),hexc("2B3A66"),0,H); face(c,"frankw",t,"flat" if t<d*.5 else "smile",(-.2,.7),y=1480,s=1.22); snowwin(c,t,50)
+@shot("c5b")
+def _(c,t,d): c.rectangle(0,0,W,H); rgba(c,hexc("8E8AA8")); c.fill(); rrect(c,560,-30,800,1160,4); fillstroke(c,hexc("F3EBDD"),14); rrect(c,660,90,600,900,8); fillstroke(c,hexc("DDD3C2"),10); circle(c,1290,620,40,LUCK2,INK,11); u=.5+.5*math.sin(t*1.1); strokehand(c,860,520+14*u,1.6,SKIN["frank"],hexc("A8483C"),-.35)
+@shot("c5b",1)
+def _(c,t,d): grad(c,hexc("9894B2"),hexc("5E5A80"),0,H); face(c,"frank",t,"sad",(-.3,.4),y=1470,s=1.22)
+@shot("g4b")
+def _(c,t,d): kitchen(c,t,night=True); c.rectangle(0,0,W,H); c.set_source_rgba(.08,.08,.22,.42); c.fill(); table(c,700,hexc("A9744A")); mug(c,520,860,1.9,hexc("7E8F5A"),True,t); u=ease_out(clamp(t/.5)); c.save(); c.translate(1120+500*(1-u),880); c.rotate(-.10+.5*(1-u)); rrect(c,-250,-140,500,270,12); fillstroke(c,WHITE,11); T(c,"CASH FOR HOUSES",0,-30,72,NAV,**BN); T(c,"ANY CONDITION",0,56,58,CORAL,**BN); c.restore()
+@shot("h1b")
+def _(c,t,d): kitchen(c,t,night=True); glowc(c,960,330,900,WARM,.45); b=lambda q: 8*abs(math.sin(t*9+q)); seated(c,"danw",520,800-b(0),.70,mood="smile",look=(.4,-.1),t=t,talk=True); seated(c,"frank",960,800-b(1),.70,mood="smile",look=(-.2,-.1),t=t,talk=True); seated(c,"mayaw",1400,800-b(2),.70,mood="smile",look=(-.4,-.1),t=t,talk=True); bigtable(c,960,770,1560); [ (c.new_path(),c.arc(960,430,260+((t*320+i*230)%920),0,TAU),outline(c,9,.45*(1-((t*320+i*230)%920)/920),LUCK2),c.stroke()) for i in range(4)]
+@shot("h1b",1)
+def _(c,t,d): j=5*math.sin(t*34)*(1-clamp(t/d)); c.rectangle(0,0,W,H); rgba(c,hexc("D9C7A0")); c.fill(); [line(c,i*160,0,i*160,H,hexc("CDB98E"),40) for i in range(13)]; c.save(); c.translate(j,0); pict(c,560,230,800,560); c.restore(); [circle(c,520+i*110,(820+i*37+t*160)%1080,8,hexc("F3EBDD")) for i in range(9)]
+@shot("i1b")
+def _(c,t,d): living(c,t,night=False,tv=False); frankchair(c,t,"smile",960,960,1.0,(.2,0)); rrect(c,1560,120,230,110,18); fillstroke(c,hexc("4F7CAC"),9); T(c,"62°",1675,206,96,WHITE,**BN); [K.line(c,[(300+i*120+14*math.sin(t*3+i+q*.6),900-q*30) for q in range(6)],9,hexc("BFE4FA"),.8) for i in range(3)]
+@shot("i1b",1)
+def _(c,t,d): j=4*math.sin(t*38); room3(c,t,"yellow","grey"); preg(c,960+j,1040,.88,"mayaw",mood="worried",look=(-.3,0),t=t); y=1040-(1080-250)*.88; rrect(c,870+j,y-36,180,76,34); fillstroke(c,hexc("4F7CAC"),10); rrect(c,1000+j,y+10,56,190,22); fillstroke(c,hexc("4F7CAC"),10); c.new_path(); y2=1040-(1080+8)*.88; c.move_to(866+j,y2+86); c.curve_to(870+j,y2-40,1050+j,y2-40,1054+j,y2+86); c.close_path(); fillstroke(c,hexc("4F7CAC"),10); circle(c,960+j,y2-18,28,WHITE,INK,9)
+@shot("j6b")
+def _(c,t,d):
+    c.rectangle(0,0,W,H); rgba(c,mix(hexc("C9775A"),hexc("1A2140"),.45)); c.fill(); [line(c,0,90+i*150,W,90+i*150,mix(mix(hexc("C9775A"),hexc("1A2140"),.45),INK,.18),7) for i in range(7)]; glowc(c,960,520,900,hexc("FFDF96"),.35); rrect(c,410,170,1100,720,8); fillstroke(c,hexc("A9AEC0"),18); c.save(); c.rectangle(440,200,1040,660); c.clip(); c.rectangle(0,0,W,H); rgba(c,hexc("F6DDA6")); c.fill(); [seated(c,k,x,800,.62,mood="smile",look=(l,.2),t=t+x,talk=int(t*1.4)%3==i) for i,(k,x,l) in enumerate((("dan",620,.4),("frank",960,-.2),("mayap",1300,-.4)))]; c.rectangle(400,770,1140,120); rgba(c,hexc("A9744A")); c.fill(); line(c,400,770,1540,770,INK,10); [ellipse(c,x,764,80,18,WHITE,INK,8) for x in(620,960,1300)]; c.restore(); line(c,960,200,960,860,hexc("A9AEC0"),20); rrect(c,380,880,1160,56,8); fillstroke(c,hexc("A9AEC0"),14)
