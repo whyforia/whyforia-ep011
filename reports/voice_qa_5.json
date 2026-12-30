@@ -1,0 +1,87 @@
+[
+ {
+  "id": "c5b",
+  "text": "He says it's the heating bill. It isn't the heating bill.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "he says it's the heating bill it isn't the heating bill",
+   "medium.en": "he says it's the heating bill it isn't the heating bill"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4b",
+  "text": "He puts the man's card on the table. He doesn't throw it away.",
+  "dur": 3.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.31,
+  "heard": {
+   "large-v3": "he puts the man's card on the table he doesn't throw it away",
+   "medium.en": "he puts the man's card on the table he doesn't throw it away"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1b",
+  "text": "Somebody laughs. I'd forgotten what that does to a wall.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "somebody laughs i'd forgotten what that does to a wall",
+   "medium.en": "somebody laughs i'd forgotten what that does to a wall"
+  },
+  "ok": true
+ },
+ {
+  "id": "i1b",
+  "text": "Frank likes it cold. Maya likes it warm. They're still discussing it.",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.77,
+  "heard": {
+   "large-v3": "frank likes it cold maya likes it warm they're still discussing it",
+   "medium.en": "frank likes it cold maya likes it warm they're still discussing it"
+  },
+  "ok": true
+ },
+ {
+  "id": "j6b",
+  "text": "There's nothing to look at. Only people, having dinner.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.55,
+  "heard": {
+   "large-v3": "there's nothing to look at only people having dinner",
+   "medium.en": "there's nothing to look at only people having dinner"
+  },
+  "ok": true
+ }
+]
