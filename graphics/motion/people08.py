@@ -205,7 +205,19 @@ def hair(c, style, col, back=False, t=0.0):
     c.restore()
 
 
+def _ph(P):
+    return (sum(ord(q) for q in str(P.get("shirt")) + str(P.get("hair"))) % 97) * 0.13
+
+
 def head(c, P, mood="flat", look=(0.0, 0.1), glow=None, t=0.0, talk=False):
+    """Alive even when still (30 Dec 2026): the head sways a little on the neck and the eyes blink."""
+    ph = _ph(P)
+    c.save(); c.translate(0, 130); c.rotate(0.016 * math.sin(t * 0.95 + ph) + (0.012 * math.sin(t * 5.2) if talk else 0)); c.translate(0, -130)
+    _head_still(c, P, mood, (look[0] + 0.10 * math.sin(t * 0.6 + ph), look[1]), glow, t, talk, blink=mood != "sleep" and (t + ph) % 3.3 < 0.14)
+    c.restore()
+
+
+def _head_still(c, P, mood="flat", look=(0.0, 0.1), glow=None, t=0.0, talk=False, blink=False):
     skin = hx(P["skin"])
     age = P["age"]
     w = P.get("face_w", 100)
@@ -262,10 +274,12 @@ def head(c, P, mood="flat", look=(0.0, 0.1), glow=None, t=0.0, talk=False):
     droop = 0 if age < 45 else (2 if age < 70 else 5)
     folds = 0 if age < 38 else (1 if age < 70 else 2)
     for side in (-1, 1):
-        if mood == "sleep":
+        if mood == "sleep" or blink:
             c.new_path(); c.move_to(side * 41 - 22 * big, 2); c.curve_to(side * 41 - 8, 14 * big, side * 41 + 8, 14 * big,
                                                                      side * 41 + 22 * big, 2)
             stroke(c, 6)
+            if blink and age >= 1:
+                brow(c, side * 41, side, hx(P.get("brow", P["hair"])), mood, thick=7 if P.get("female") else 9, bushy=age >= 70)
             continue
         eye(c, side * 41, look, h=eh, droop=droop, lashes=P.get("female", False), iris=P.get("iris", "6B4A2E"),
             folds=folds, big=big)
@@ -640,6 +654,8 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     seated = pose.startswith("sit")
     sink = 0
     c.save(); c.translate(x, y); c.scale(s, s)
+    if not pose.endswith("_walk"):
+        c.scale(1, 1 + 0.0055 * math.sin(t * 2.3 + _ph(P)))          # breathing, from the feet up
     if seated:
         # seat_y = cushion top in local units (negative, above the floor). The legs fold at the seat: the
         # thighs come towards us (short, foreshortened), the shins go down to the floor; the whole upper

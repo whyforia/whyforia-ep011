@@ -9,7 +9,7 @@ SHOTS={}
 def shot(lid,part=0):
     def deco(fn):
         def run(ctx,t,d):
-            del _STAMPS[:]; untilt(); fn(ctx,t,d)
+            del _STAMPS[:]; untilt(); z=1+(0 if lid=='end' else .022*clamp(t/max(.1,d))); ctx.save(); ctx.translate(960,540); ctx.scale(z,z); ctx.translate(-960,-540); fn(ctx,t,d); ctx.restore()
             for a in _STAMPS: chapter(ctx,*a)
             del _STAMPS[:]; untilt()
         SHOTS[(lid,part)]=run; return fn
