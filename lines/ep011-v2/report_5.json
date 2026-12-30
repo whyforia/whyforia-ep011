@@ -1,0 +1,191 @@
+[
+  {
+    "id": "a5",
+    "text": "They're looking at a house.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 1.8,
+        "words_heard": 1.0,
+        "heard": "They're looking at a house.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "They painted Bedroom Three yellow, because they didn't know who was coming.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "They painted bedroom three yellow because they didn't know who was coming",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "text": "Bedroom Three got a treadmill. Then it got the boxes that were on the treadmill.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.933,
+        "heard": "Bedroom 3 got a treadmill, then it got the boxes that were on the treadmill.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "If we take the coats out, the crib fits in the closet.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "If we take the coats out, the crib fits in the closet.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "e0",
+    "text": "Now, this is where somebody tells you whose fault it is.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.07,
+        "words_heard": 1.0,
+        "heard": "Now, this is where somebody tells you whose fault it is.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "f0",
+    "text": "In October, he put on the good jacket, and he went to see a condo.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "In October, he put on the good jacket and he went to see a condo.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "g0",
+    "text": "In January, a man rings the bell. He doesn't look at Frank. He looks at my walls.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "In January, a man rings the bell.  He doesn't look at Frank, he looks at my walls.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "g8",
+    "text": "Dan. There's a man on that roof.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 9.47,
+        "words_heard": 1.0,
+        "heard": "Dan, there's a man on that roof. I mean, I tensed read, I've ever flown this a man on that roof.",
+        "gen_s": 7.2
+      },
+      {
+        "seed": 147,
+        "ok": true,
+        "dur_s": 2.6,
+        "words_heard": 1.0,
+        "heard": "Dan there's a man on that roof",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "text": "Maya asks for the bathroom. She takes the wrong door.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "Maya asks for the bathroom. She takes the wrong door.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "i2",
+    "text": "Frank keeps the downstairs. His kitchen, his table, his chair. They get the stairs, and everything at the top of them.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 7.33,
+        "words_heard": 1.0,
+        "heard": "Frank keeps the downstairs, his kitchen, his table, his chair.  They get the stairs and everything at the top of them.",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "j4",
+    "text": "This is straight.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 4.67,
+        "words_heard": 1.0,
+        "heard": "This is straight.",
+        "gen_s": 4.4
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "This is straight. One tree...",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "This is straight. This is straight.",
+        "gen_s": 4.7
+      }
+    ]
+  }
+]
