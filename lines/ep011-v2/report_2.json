@@ -1,0 +1,183 @@
+[
+  {
+    "id": "a2",
+    "text": "And tonight, somebody has parked outside me, with the lights off.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.93,
+        "words_heard": 1.0,
+        "heard": "And tonight, somebody has parked outside me, with the lights off.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "It's terrible.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "It's terrible.",
+        "gen_s": 3.7
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "It's terrible.  A free...  Why?",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 10.87,
+        "words_heard": 1.0,
+        "heard": "It's terrible.  A free sefer you.",
+        "gen_s": 8.4
+      }
+    ]
+  },
+  {
+    "id": "c0",
+    "text": "Houses don't empty all at once.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "Houses don't empty all at once.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "d0",
+    "text": "The car outside belongs to Dan and Maya.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "The car outside belongs to Dan and Maya.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "text": "Today, the typical first-time buyer in America is forty.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 0.9,
+        "heard": "Today, the typical first-time buyer in America is 40.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "There's a number behind it, and the number is true. Boomers with no children at home own twenty-eight percent of America's big houses. Millennials with children own sixteen.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 9.4,
+        "words_heard": 0.862,
+        "heard": "There's a number behind it, and the number is true.  Boomers with no children at home own 28% of America's big houses.  Millennials with children own 16.",
+        "gen_s": 7.6
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "text": "You wouldn't need a table that size, sir.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 1.0,
+        "heard": "You wouldn't need a table that size, sir.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "That night it snows, and then it freezes, and the gutter over Bedroom Three starts to pull away.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 0.944,
+        "heard": "That night it snows and then it freezes and the gutter over Bedroom 3 starts to pull away",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "g13",
+    "text": "We're... we were looking at your house.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 0.857,
+        "heard": "Where we were looking at your house",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "h7",
+    "text": "Nobody says a word about money.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.0,
+        "words_heard": 1.0,
+        "heard": "Nobody says a word about money.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "j1",
+    "text": "Dan fixed the gutter. Then Frank fixed what Dan did to the gutter.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.93,
+        "words_heard": 1.0,
+        "heard": "Dan fixed the gutter.  Then Frank fixed what Dan did to the gutter.",
+        "gen_s": 4.2
+      }
+    ]
+  }
+]
