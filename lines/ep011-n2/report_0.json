@@ -1,0 +1,17 @@
+[
+  {
+    "id": "c5b",
+    "text": "He says it's the heating bill. It isn't the heating bill.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 52,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "He says it's the heating bill. It isn't the heating bill.",
+        "gen_s": 4.0
+      }
+    ]
+  }
+]
