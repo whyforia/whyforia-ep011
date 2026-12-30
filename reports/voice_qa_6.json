@@ -1,0 +1,1631 @@
+[
+ {
+  "id": "a0",
+  "text": "I have three bedrooms, one bathroom, and a gutter that leaks.",
+  "dur": 3.65,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.01,
+  "heard": {
+   "large-v3": "i have three bedrooms one bathroom and a gutter that leaks",
+   "medium.en": "i have three bedrooms one bathroom and a gutter that leaks"
+  },
+  "ok": true
+ },
+ {
+  "id": "a1",
+  "text": "I have a man of seventy-one, who sleeps in a chair.",
+  "dur": 2.54,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.72,
+  "heard": {
+   "large-v3": "i have a man of seventy one who sleeps in a chair",
+   "medium.en": "i have a man of seventy one who sleeps in a chair"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "And tonight, somebody has parked outside me, with the lights off.",
+  "dur": 3.78,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 2.91,
+  "heard": {
+   "large-v3": "and tonight somebody has parked outside me with the lights off",
+   "medium.en": "and tonight somebody has parked outside me with the lights off"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "text": "They've been there for forty minutes.",
+  "dur": 1.72,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.49,
+  "heard": {
+   "large-v3": "they've been there for forty minutes",
+   "medium.en": "they've been there for forty minutes"
+  },
+  "ok": true
+ },
+ {
+  "id": "a4",
+  "text": "They aren't thieves. They're doing what people their age do on a Friday night.",
+  "dur": 4.1,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.41,
+  "heard": {
+   "large-v3": "they aren't thieves they're doing what people their age do on a friday night",
+   "medium.en": "they aren't thieves they're doing what people their age do on a friday night"
+  },
+  "ok": true
+ },
+ {
+  "id": "a5",
+  "text": "They're looking at a house.",
+  "dur": 1.34,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.73,
+  "heard": {
+   "large-v3": "they're looking at a house",
+   "medium.en": "they're looking at a house"
+  },
+  "ok": true
+ },
+ {
+  "id": "a6",
+  "text": "My name is Fourteen Alder Street. And this is about the room nobody opens.",
+  "dur": 4.16,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.37,
+  "heard": {
+   "large-v3": "my name is fourteen alder street and this is about the room nobody opens",
+   "medium.en": "my name is fourteen alder street and this is about the room nobody opens"
+  },
+  "ok": true
+ },
+ {
+  "id": "b0",
+  "text": "They came to see me in nineteen eighty-five. Frank drove a delivery van. Helen taught second grade.",
+  "dur": 5.57,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.23,
+  "heard": {
+   "large-v3": "they came to see me in nineteen eighty five frank drove a delivery van helen taught second grade",
+   "medium.en": "they came to see me in nineteen eighty five frank drove a delivery van helen taught second grade"
+  },
+  "ok": true
+ },
+ {
+  "id": "b1",
+  "text": "They walked through me once. Eleven minutes.",
+  "dur": 2.81,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.49,
+  "heard": {
+   "large-v3": "they walked through me once eleven minutes",
+   "medium.en": "they walked through me once eleven minutes"
+  },
+  "ok": true
+ },
+ {
+  "id": "b10",
+  "text": "You have no idea how good it feels to be full.",
+  "dur": 2.37,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.64,
+  "heard": {
+   "large-v3": "you have no idea how good it feels to be full",
+   "medium.en": "you have no idea how good it feels to be full"
+  },
+  "ok": true
+ },
+ {
+  "id": "b2",
+  "text": "The kitchen's awful.",
+  "dur": 1.66,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.81,
+  "heard": {
+   "large-v3": "the kitchen's awful",
+   "medium.en": "the kitchen's awful"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "text": "It's terrible.",
+  "dur": 1.28,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.56,
+  "heard": {
+   "large-v3": "it's terrible",
+   "medium.en": "it's terrible"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "Shall we?",
+  "dur": 0.89,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.25,
+  "heard": {
+   "large-v3": "shall we",
+   "medium.en": "shall we"
+  },
+  "ok": true
+ },
+ {
+  "id": "b5",
+  "text": "That was it. They said yes in the driveway. He was twenty-eight.",
+  "dur": 3.83,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.39,
+  "heard": {
+   "large-v3": "that was it they said yes in the driveway he was twenty eight",
+   "medium.en": "that was it they said yes in the driveway he was twenty eight"
+  },
+  "ok": true
+ },
+ {
+  "id": "b6",
+  "text": "They painted Bedroom Three yellow, because they didn't know who was coming.",
+  "dur": 3.42,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.51,
+  "heard": {
+   "large-v3": "they painted bedroom three yellow because they didn't know who was coming",
+   "medium.en": "they painted bedroom three yellow because they didn't know who was coming"
+  },
+  "ok": true
+ },
+ {
+  "id": "b7",
+  "text": "Maggie came. Then Ben came. Then a dog came, and nobody had voted for the dog.",
+  "dur": 5.25,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.05,
+  "heard": {
+   "large-v3": "maggie came then ben came then a dog came and nobody had voted for the dog",
+   "medium.en": "maggie came then ben came then a dog came and nobody had voted for the dog"
+  },
+  "ok": true
+ },
+ {
+  "id": "b8",
+  "text": "Every birthday, somebody stood against the door of Bedroom Three, with a book on their head. And Helen drew a line.",
+  "dur": 5.99,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.51,
+  "heard": {
+   "large-v3": "every birthday somebody stood against the door of bedroom three with a book on their head and helen drew a line",
+   "medium.en": "every birthday somebody stood against the door of bedroom three with a book on their head and helen drew a line"
+  },
+  "ok": true
+ },
+ {
+  "id": "b9",
+  "text": "Socks on my stairs. A baseball through my window. Four people, one bathroom.",
+  "dur": 5.23,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.49,
+  "heard": {
+   "large-v3": "socks on my stairs a baseball through my window four people one bathroom",
+   "medium.en": "socks on my stairs a baseball through my window four people one bathroom"
+  },
+  "ok": true
+ },
+ {
+  "id": "c0",
+  "text": "Houses don't empty all at once.",
+  "dur": 2.05,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.93,
+  "heard": {
+   "large-v3": "houses don't empty all at once",
+   "medium.en": "houses don't empty all at once"
+  },
+  "ok": true
+ },
+ {
+  "id": "c1",
+  "text": "Ben left with a backpack. Maggie left with a van. The dog left the way dogs do.",
+  "dur": 4.55,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.74,
+  "heard": {
+   "large-v3": "ben left with a backpack maggie left with a van the dog left the way dogs do",
+   "medium.en": "ben left with a backpack maggie left with a van the dog left the way dogs do"
+  },
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "text": "The lines on the door stopped.",
+  "dur": 1.48,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.05,
+  "heard": {
+   "large-v3": "the lines on the door stopped",
+   "medium.en": "the lines on the door stopped"
+  },
+  "ok": true
+ },
+ {
+  "id": "c3",
+  "text": "Bedroom Three got a treadmill. Then it got the boxes that were on the treadmill.",
+  "dur": 3.99,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.76,
+  "heard": {
+   "large-v3": "bedroom three got a treadmill then it got the boxes that were on the treadmill",
+   "medium.en": "bedroom three got a treadmill then it got the boxes that were on the treadmill"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "text": "And two winters ago, Helen went into hospital with a small bag. Only the bag came home.",
+  "dur": 5.39,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.15,
+  "heard": {
+   "large-v3": "and two winters ago helen went into hospital with a small bag only the bag came home",
+   "medium.en": "and two winters ago helen went into hospital with a small bag only the bag came home"
+  },
+  "ok": true
+ },
+ {
+  "id": "c5",
+  "text": "Frank closed the door of Bedroom Three. He turned off the heating in there.",
+  "dur": 4.09,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.42,
+  "heard": {
+   "large-v3": "frank closed the door of bedroom three he turned off the heating in there",
+   "medium.en": "frank closed the door of bedroom three he turned off the heating in there"
+  },
+  "ok": true
+ },
+ {
+  "id": "c5b",
+  "text": "He says it's the heating bill. It isn't the heating bill.",
+  "dur": 2.82,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 3.9,
+  "heard": {
+   "large-v3": "he says it's the heating bill it isn't the heating bill",
+   "medium.en": "he says it's the heating bill it isn't the heating bill"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6",
+  "text": "Now he lives in two of my rooms. The kitchen, and the chair.",
+  "dur": 3.32,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.92,
+  "heard": {
+   "large-v3": "now he lives in two of my rooms the kitchen and the chair",
+   "medium.en": "now he lives in two of my rooms the kitchen and the chair"
+  },
+  "ok": true
+ },
+ {
+  "id": "c7",
+  "text": "I'm two thousand square feet. I've never been so big.",
+  "dur": 3.06,
+  "both_missed": [
+   "thousand"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "low_both": [
+   "2"
+  ],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.27,
+  "heard": {
+   "large-v3": "i'm two zero square feet i've never been so big",
+   "medium.en": "i'm two zero square feet i've never been so big"
+  },
+  "ok": false
+ },
+ {
+  "id": "d0",
+  "text": "The car outside belongs to Dan and Maya.",
+  "dur": 2.29,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "maya"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.49,
+  "heard": {
+   "large-v3": "the car outside belongs to dan and maya",
+   "medium.en": "the car outside belongs to dan and maya"
+  },
+  "ok": false
+ },
+ {
+  "id": "d1",
+  "text": "They rent one room, with a kitchen in it. Or one kitchen, with a bed in it. It depends on the time of day.",
+  "dur": 6.16,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.9,
+  "heard": {
+   "large-v3": "they rent one room with a kitchen in it or one kitchen with a bed in it it depends on the time of day",
+   "medium.en": "they rent one room with a kitchen in it or one kitchen with a bed in it it depends on the time of day"
+  },
+  "ok": true
+ },
+ {
+  "id": "d10",
+  "text": "That one. Upstairs, on the left. That's a yellow room. I can tell.",
+  "dur": 4.58,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "that one upstairs on the left that's a yellow room i can tell",
+   "medium.en": "that one upstairs on the left that's a yellow room i can tell"
+  },
+  "ok": true
+ },
+ {
+  "id": "d2",
+  "text": "The baby's due in March.",
+  "dur": 1.62,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.09,
+  "heard": {
+   "large-v3": "the baby's due in march",
+   "medium.en": "the baby's due in march"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3",
+  "text": "If we take the coats out, the crib fits in the closet.",
+  "dur": 3.52,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.41,
+  "heard": {
+   "large-v3": "if we take the coats out the crib fits in the closet",
+   "medium.en": "if we take the coats out the crib fits in the closet"
+  },
+  "ok": true
+ },
+ {
+  "id": "d4",
+  "text": "Dan. We're not putting the baby in the closet.",
+  "dur": 2.78,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.24,
+  "heard": {
+   "large-v3": "dan we're not putting the baby in the closet",
+   "medium.en": "dan we're not putting the baby in the closet"
+  },
+  "ok": true
+ },
+ {
+  "id": "d5",
+  "text": "With the door open.",
+  "dur": 1.43,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.8,
+  "heard": {
+   "large-v3": "with the door open",
+   "medium.en": "with the door open"
+  },
+  "ok": true
+ },
+ {
+  "id": "d6",
+  "text": "They've been saving for six years. Every spring, they know exactly how much they need. And every spring, the house has moved.",
+  "dur": 7.28,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.02,
+  "heard": {
+   "large-v3": "they've been saving for six years every spring they know exactly how much they need and every spring the house is moved",
+   "medium.en": "they've been saving for six years every spring they know exactly how much they need and every spring the house has moved"
+  },
+  "ok": true
+ },
+ {
+  "id": "d7",
+  "text": "When Frank bought me, most people got their first house before they were thirty.",
+  "dur": 4.05,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.46,
+  "heard": {
+   "large-v3": "when frank bought me most people got their first house before they were thirty",
+   "medium.en": "when frank bought me most people got their first house before they were thirty"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8",
+  "text": "Today, the typical first-time buyer in America is forty.",
+  "dur": 3.17,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.22,
+  "tail_cut": false,
+  "wps": 3.15,
+  "heard": {
+   "large-v3": "today the typical first time buyer in america is forty",
+   "medium.en": "today the typical first time buyer in america is forty"
+  },
+  "ok": true
+ },
+ {
+  "id": "d9",
+  "text": "So on Fridays, they drive. They pick a street with trees. They turn off the lights. And they choose who'd sleep where.",
+  "dur": 6.32,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.48,
+  "heard": {
+   "large-v3": "so on fridays they drive they pick a street with trees they turn off the lights and they choose who'd sleep where",
+   "medium.en": "so on fridays they drive they pick a street with trees they turn off the lights and they choose who'd sleep where"
+  },
+  "ok": true
+ },
+ {
+  "id": "e0",
+  "text": "Now, this is where somebody tells you whose fault it is.",
+  "dur": 2.7,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.2,
+  "tail_cut": false,
+  "wps": 4.07,
+  "heard": {
+   "large-v3": "now this is where somebody tells you whose fault it is",
+   "medium.en": "now this is where somebody tells you whose fault it is"
+  },
+  "ok": true
+ },
+ {
+  "id": "e1",
+  "text": "Frank reads it on his phone. People like him are sitting on all the houses.",
+  "dur": 3.91,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.84,
+  "heard": {
+   "large-v3": "frank reads it on his phone people like him are sitting on all the houses",
+   "medium.en": "frank reads it on his phone people like him are sitting on all the houses"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2",
+  "text": "He reads it twice. He looks at the ceiling. He looks at me.",
+  "dur": 3.89,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.34,
+  "heard": {
+   "large-v3": "he reads it twice he looks at the ceiling he looks at me",
+   "medium.en": "he reads it twice he looks at the ceiling he looks at me"
+  },
+  "ok": true
+ },
+ {
+  "id": "e3",
+  "text": "Maya reads it on hers. People like her buy too many coffees.",
+  "dur": 3.58,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "maya reads it on hers people like her buy too many coffees",
+   "medium.en": "maya reads it on hers people like her buy too many coffees"
+  },
+  "ok": true
+ },
+ {
+  "id": "e4",
+  "text": "She looks at her coffee. It's tap water. It's in a coffee cup.",
+  "dur": 3.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.49,
+  "heard": {
+   "large-v3": "she looks at her coffee it's tap water it's in a coffee cup",
+   "medium.en": "she looks at her coffee it's tap water it's in a coffee cup"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5",
+  "text": "There's a number behind it, and the number is true. Boomers with no children at home own twenty-eight percent of America's big houses. Millennials with children own sixteen.",
+  "dur": 8.84,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.28,
+  "heard": {
+   "large-v3": "there's a number behind it and the number is true boomers with no children at home own twenty eight percent of america's big houses millennials with children own sixteen",
+   "medium.en": "there's a number behind it and the number is true boomers with no children at home own twenty eight percent of america's big houses millennials with children own sixteen percent"
+  },
+  "ok": true
+ },
+ {
+  "id": "e6",
+  "text": "So it looks simple. He has rooms he doesn't use. They need a room. He should just go.",
+  "dur": 5.35,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "so it looks simple he has rooms he doesn't use they need a room he should just go",
+   "medium.en": "so it looks simple he has rooms he doesn't use they need a room he should just go"
+  },
+  "ok": true
+ },
+ {
+  "id": "e7",
+  "text": "He tried.",
+  "dur": 0.78,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "he tried",
+   "medium.en": "he tried"
+  },
+  "ok": true
+ },
+ {
+  "id": "f0",
+  "text": "In October, he put on the good jacket, and he went to see a condo.",
+  "dur": 3.26,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.6,
+  "heard": {
+   "large-v3": "in october he put on the good jacket and he went to see a condo",
+   "medium.en": "in october he put on the good jacket and he went to see a condo"
+  },
+  "ok": true
+ },
+ {
+  "id": "f1",
+  "text": "One bedroom. Very low maintenance.",
+  "dur": 4.01,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 1.25,
+  "heard": {
+   "large-v3": "one bedroom very low maintenance",
+   "medium.en": "one bedroom very low maintenance"
+  },
+  "ok": true
+ },
+ {
+  "id": "f2",
+  "text": "He'd sell me, he'd pay the fees, he'd pay the taxes. And the condo would cost nearly all of it. For a third of the space.",
+  "dur": 6.61,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.93,
+  "heard": {
+   "large-v3": "he'd sell me he'd pay the fees he'd pay the taxes and the condo would cost nearly all of it for a third of the space",
+   "medium.en": "he'd sell me he'd pay the fees he'd pay the taxes and the condo would cost nearly all of it for a third of the space"
+  },
+  "ok": true
+ },
+ {
+  "id": "f3",
+  "text": "More than half of the owners his age have finished paying for their homes. If they move, they start again. At seventy-one.",
+  "dur": 7.77,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.66,
+  "tail_cut": false,
+  "wps": 2.96,
+  "heard": {
+   "large-v3": "more than half of the owners his age have finished paying for their homes if they move they start again at seventy one",
+   "medium.en": "more than half of the owners his age have finished paying for their homes if they move they start again at seventy one"
+  },
+  "ok": false
+ },
+ {
+  "id": "f4",
+  "text": "Where would the table go?",
+  "dur": 2.29,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.18,
+  "heard": {
+   "large-v3": "where would the table go",
+   "medium.en": "where would the table go"
+  },
+  "ok": true
+ },
+ {
+  "id": "f5",
+  "text": "You wouldn't need a table that size, sir.",
+  "dur": 3.83,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.16,
+  "tail_cut": false,
+  "wps": 2.09,
+  "heard": {
+   "large-v3": "you wouldn't need a table that size sir",
+   "medium.en": "you wouldn't need a table that size sir"
+  },
+  "ok": true
+ },
+ {
+  "id": "f6",
+  "text": "He thought about that all the way home.",
+  "dur": 1.85,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.32,
+  "heard": {
+   "large-v3": "he thought about that all the way home",
+   "medium.en": "he thought about that all the way home"
+  },
+  "ok": true
+ },
+ {
+  "id": "f7",
+  "text": "So he isn't sitting on me. He's stuck in me. It looks the same from the street.",
+  "dur": 4.5,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.78,
+  "heard": {
+   "large-v3": "so he isn't sitting on me he's stuck in me it looks the same from the street",
+   "medium.en": "so he isn't sitting on me he's stuck in me it looks the same from the street"
+  },
+  "ok": true
+ },
+ {
+  "id": "g0",
+  "text": "In January, a man rings the bell. He doesn't look at Frank. He looks at my walls.",
+  "dur": 5.11,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "in january a man rings the bell he doesn't look at frank he looks at my walls",
+   "medium.en": "in january a man rings the bell he doesn't look at frank he looks at my walls"
+  },
+  "ok": true
+ },
+ {
+  "id": "g1",
+  "text": "Cash. This week. You don't even have to clean.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.21,
+  "heard": {
+   "large-v3": "cash this week you don't even have to clean",
+   "medium.en": "cash this week you don't even have to clean"
+  },
+  "ok": true
+ },
+ {
+  "id": "g10",
+  "text": "And then the ladder stops.",
+  "dur": 1.44,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "and"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.47,
+  "heard": {
+   "large-v3": "and then the ladder stops",
+   "medium.en": "and then the ladder stops"
+  },
+  "ok": false
+ },
+ {
+  "id": "g11",
+  "text": "I've got it! I've got it. Don't look down.",
+  "dur": 3.19,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 2.82,
+  "heard": {
+   "large-v3": "i've got it i've got it don't look down",
+   "medium.en": "i've got it i've got it don't look down"
+  },
+  "ok": true
+ },
+ {
+  "id": "g12",
+  "text": "Who the hell are you?",
+  "dur": 2.17,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.3,
+  "heard": {
+   "large-v3": "who the hell are you",
+   "medium.en": "who the hell are you"
+  },
+  "ok": true
+ },
+ {
+  "id": "g13",
+  "text": "We're... we were looking at your house.",
+  "dur": 4.67,
+  "both_missed": [
+   "were"
+  ],
+  "extra_both": [
+   "we're"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.26,
+  "tail_cut": false,
+  "wps": 1.5,
+  "heard": {
+   "large-v3": "we're we we're looking at your house",
+   "medium.en": "we're we we're looking at your house"
+  },
+  "ok": false
+ },
+ {
+  "id": "g2",
+  "text": "Would you live here?",
+  "dur": 2.02,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.98,
+  "heard": {
+   "large-v3": "would you live here",
+   "medium.en": "would you live here"
+  },
+  "ok": true
+ },
+ {
+  "id": "g3",
+  "text": "In this? No. This comes down.",
+  "dur": 3.42,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 1.75,
+  "heard": {
+   "large-v3": "in this no this comes down",
+   "medium.en": "in this no this comes down"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4",
+  "text": "Frank says he'll think about it. And I felt that in every one of my beams.",
+  "dur": 4.21,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.8,
+  "heard": {
+   "large-v3": "frank says he'll think about it and i felt that in every one of my beams",
+   "medium.en": "frank says he'll think about it and i felt that in every one of my beams"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4b",
+  "text": "He puts the man's card on the table. He doesn't throw it away.",
+  "dur": 3.56,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.65,
+  "heard": {
+   "large-v3": "he puts the man's card on the table he doesn't throw it away",
+   "medium.en": "he puts the man's card on the table he doesn't throw it away"
+  },
+  "ok": true
+ },
+ {
+  "id": "g5",
+  "text": "That night it snows, and then it freezes, and the gutter over Bedroom Three starts to pull away.",
+  "dur": 5.39,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.1,
+  "tail_cut": false,
+  "wps": 3.34,
+  "heard": {
+   "large-v3": "that night it snows and then it freezes and the gutter over bedroom three starts to pull away",
+   "medium.en": "that night it snows and then it freezes and the gutter over bedroom three starts to pull away"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6",
+  "text": "Helen always held the ladder.",
+  "dur": 1.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.99,
+  "heard": {
+   "large-v3": "helen always held the ladder",
+   "medium.en": "helen always held the ladder"
+  },
+  "ok": true
+ },
+ {
+  "id": "g7",
+  "text": "It's Friday. Half past eleven. There's a car outside with the lights off.",
+  "dur": 4.32,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.01,
+  "heard": {
+   "large-v3": "it's friday half past eleven there's a car outside with the lights off",
+   "medium.en": "it's friday half past eleven there's a car outside with the lights off"
+  },
+  "ok": true
+ },
+ {
+  "id": "g8",
+  "text": "Dan. There's a man on that roof.",
+  "dur": 2.48,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 2.82,
+  "heard": {
+   "large-v3": "dan there's a man on that roof",
+   "medium.en": "dan there's a man on that roof"
+  },
+  "ok": true
+ },
+ {
+  "id": "g9",
+  "text": "The first foot slips. Then the ladder does.",
+  "dur": 2.56,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "the first foot slips then the ladder does",
+   "medium.en": "the first foot slips then the ladder does"
+  },
+  "ok": true
+ },
+ {
+  "id": "h0",
+  "text": "So he makes them tea. What else do you do, with people who've saved your neck?",
+  "dur": 4.11,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.89,
+  "heard": {
+   "large-v3": "so he makes them tea what else do you do with people who've saved your neck",
+   "medium.en": "so he makes them tea what else do you do with people who've saved your neck"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1",
+  "text": "They sit at the table. The big one. It's the first time in two years that anybody has needed more than one chair.",
+  "dur": 6.5,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.54,
+  "heard": {
+   "large-v3": "they sit at the table the big one it's the first time in two years that anybody has needed more than one chair",
+   "medium.en": "they sit at the table the big one it's the first time in two years that anybody has needed more than one chair"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1b",
+  "text": "Somebody laughs. I'd forgotten what that does to a wall.",
+  "dur": 3.46,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.89,
+  "heard": {
+   "large-v3": "somebody laughs i'd forgotten what that does to a wall",
+   "medium.en": "somebody laughs i'd forgotten what that does to a wall"
+  },
+  "ok": true
+ },
+ {
+  "id": "h2",
+  "text": "Maya asks for the bathroom. She takes the wrong door.",
+  "dur": 3.41,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.93,
+  "heard": {
+   "large-v3": "maya asks for the bathroom she takes the wrong door",
+   "medium.en": "maya asks for the bathroom she takes the wrong door"
+  },
+  "ok": true
+ },
+ {
+  "id": "h3",
+  "text": "It's cold in there. It smells of cardboard. And under the dust, on one wall, it's yellow.",
+  "dur": 4.45,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.82,
+  "heard": {
+   "large-v3": "it's cold in there it smells of cardboard and under the dust on one wall it's yellow",
+   "medium.en": "it's cold in there it smells of cardboard and under the dust on one wall it's yellow"
+  },
+  "ok": true
+ },
+ {
+  "id": "h4",
+  "text": "She finds the lines. Maggie, five. Ben, three. Ben, eleven, on his toes, cheating.",
+  "dur": 5.78,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 2.42,
+  "heard": {
+   "large-v3": "she finds the lines maggie five ben three ben eleven on his toes cheating",
+   "medium.en": "she finds the lines maggie five ben three ben eleven on his toes cheating"
+  },
+  "ok": true
+ },
+ {
+  "id": "h5",
+  "text": "He was. He was cheating.",
+  "dur": 3.59,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.12,
+  "tail_cut": false,
+  "wps": 1.39,
+  "heard": {
+   "large-v3": "he was he was cheating",
+   "medium.en": "he was he was cheating"
+  },
+  "ok": true
+ },
+ {
+  "id": "h6",
+  "text": "He hasn't stood in that doorway for two years. He's standing in it now.",
+  "dur": 3.68,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.8,
+  "heard": {
+   "large-v3": "he hasn't stood in that doorway for two years he's standing in it now",
+   "medium.en": "he hasn't stood in that doorway for two years he's standing in it now"
+  },
+  "ok": true
+ },
+ {
+  "id": "h7",
+  "text": "Nobody says a word about money.",
+  "dur": 1.85,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.24,
+  "heard": {
+   "large-v3": "nobody says a word about money",
+   "medium.en": "nobody says a word about money"
+  },
+  "ok": true
+ },
+ {
+  "id": "i0",
+  "text": "They can't afford me. He can't afford to leave. That's still true in the morning.",
+  "dur": 4.39,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.42,
+  "heard": {
+   "large-v3": "they can't afford me he can't afford to leave that's still true in the morning",
+   "medium.en": "they can't afford me he can't afford to leave that's still true in the morning"
+  },
+  "ok": true
+ },
+ {
+  "id": "i1",
+  "text": "So it takes a lawyer, three Sundays, and one terrible argument about the heating.",
+  "dur": 4.58,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 3.06,
+  "heard": {
+   "large-v3": "so it takes a lawyer three sundays and one terrible argument about the heating",
+   "medium.en": "so it takes a lawyer three sundays and one terrible argument about the heating"
+  },
+  "ok": true
+ },
+ {
+  "id": "i1b",
+  "text": "Frank likes it cold. Maya likes it warm. They're still discussing it.",
+  "dur": 4.21,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.85,
+  "heard": {
+   "large-v3": "frank likes it cold maya likes it warm they're still discussing it",
+   "medium.en": "frank likes it cold maya likes it warm they're still discussing it"
+  },
+  "ok": true
+ },
+ {
+  "id": "i2",
+  "text": "Frank keeps the downstairs. His kitchen, his table, his chair. They get the stairs, and everything at the top of them.",
+  "dur": 6.9,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "frank keeps the downstairs his kitchen his table his chair they get the stairs and everything at the top of them",
+   "medium.en": "frank keeps the downstairs his kitchen his table his chair they get the stairs and everything at the top of them"
+  },
+  "ok": true
+ },
+ {
+  "id": "i3",
+  "text": "They pay him every month. Slowly. The way he paid for me. And one day, a long time from now, I'm theirs.",
+  "dur": 7.1,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "they pay him every month slowly the way he paid for me and one day a long time from now i'm theirs",
+   "medium.en": "they pay him every month slowly the way he paid for me and one day a long time from now i'm theirs"
+  },
+  "ok": true
+ },
+ {
+  "id": "i4",
+  "text": "I'm not saying it works for everyone. I'm one house.",
+  "dur": 2.78,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.6,
+  "heard": {
+   "large-v3": "i'm not saying it works for everyone i'm one house",
+   "medium.en": "i'm not saying it works for everyone i'm one house"
+  },
+  "ok": true
+ },
+ {
+  "id": "i5",
+  "text": "But I've been listening to people through my walls for sixty years. And they were never on two sides. They were on two sides of a door.",
+  "dur": 6.76,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.99,
+  "heard": {
+   "large-v3": "but i've been listening to people through my walls for sixty years and they were never on two sides they were on two sides of a door",
+   "medium.en": "but i've been listening to people through my walls for sixty years and they were never on two sides they were on two sides of a door"
+  },
+  "ok": true
+ },
+ {
+  "id": "j0",
+  "text": "Bedroom Three is warm again. It has a crib in it, and a very small person who has opinions at four in the morning.",
+  "dur": 5.9,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 4.07,
+  "heard": {
+   "large-v3": "bedroom three is warm again it has a crib in it and a very small person who has opinions at four in the morning",
+   "medium.en": "bedroom three is warm again it has a crib in it and a very small person who has opinions at four in the morning"
+  },
+  "ok": true
+ },
+ {
+  "id": "j1",
+  "text": "Dan fixed the gutter. Then Frank fixed what Dan did to the gutter.",
+  "dur": 3.88,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "dan fixed the gutter then frank fixed what dan did to the gutter",
+   "medium.en": "dan fixed the gutter then frank fixed what dan did to the gutter"
+  },
+  "ok": true
+ },
+ {
+  "id": "j2",
+  "text": "Last Sunday, somebody stood against the door, with a book on their head. It wasn't the baby.",
+  "dur": 5.09,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.34,
+  "heard": {
+   "large-v3": "last sunday somebody stood against the door with a book on their head it wasn't the baby",
+   "medium.en": "last sunday somebody stood against the door with a book on their head it wasn't the baby"
+  },
+  "ok": true
+ },
+ {
+  "id": "j3",
+  "text": "Stand up straight, Frank.",
+  "dur": 1.51,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.18,
+  "tail_cut": false,
+  "wps": 2.65,
+  "heard": {
+   "large-v3": "stand up straight frank",
+   "medium.en": "stand up straight frank"
+  },
+  "ok": true
+ },
+ {
+  "id": "j4",
+  "text": "This is straight.",
+  "dur": 4.5,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.18,
+  "tail_cut": false,
+  "wps": 0.67,
+  "heard": {
+   "large-v3": "this is straight",
+   "medium.en": "this is straight olm you"
+  },
+  "ok": false
+ },
+ {
+  "id": "j5",
+  "text": "He's two inches shorter than he used to be. They wrote it down anyway.",
+  "dur": 3.85,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.64,
+  "heard": {
+   "large-v3": "he's two inches shorter than he used to be they wrote it down anyway",
+   "medium.en": "he's two inches shorter than he used to be they wrote it down anyway"
+  },
+  "ok": true
+ },
+ {
+  "id": "j6",
+  "text": "On Friday nights, nobody parks outside me anymore.",
+  "dur": 2.84,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.26,
+  "tail_cut": false,
+  "wps": 2.82,
+  "heard": {
+   "large-v3": "on friday nights nobody parks outside me anymore",
+   "medium.en": "on friday nights nobody parks outside me anymore"
+  },
+  "ok": true
+ },
+ {
+  "id": "j6b",
+  "text": "There's nothing to look at. Only people, having dinner.",
+  "dur": 3.16,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.28,
+  "tail_cut": false,
+  "wps": 2.85,
+  "heard": {
+   "large-v3": "there's nothing to look at only people having dinner",
+   "medium.en": "there's nothing to look at only people having dinner"
+  },
+  "ok": true
+ },
+ {
+  "id": "j7",
+  "text": "I have three bedrooms, one bathroom, and a gutter that doesn't leak.",
+  "dur": 3.72,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.34,
+  "tail_cut": false,
+  "wps": 3.23,
+  "heard": {
+   "large-v3": "i have three bedrooms one bathroom and a gutter that doesn't leak",
+   "medium.en": "i have three bedrooms one bathroom and a gutter that doesn't leak"
+  },
+  "ok": true
+ },
+ {
+  "id": "j8",
+  "text": "I'm full.",
+  "dur": 0.82,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.44,
+  "heard": {
+   "large-v3": "i'm full",
+   "medium.en": "i'm full"
+  },
+  "ok": true
+ }
+]
